@@ -29,10 +29,10 @@ description = "Recipe featuring kidney beans and chickpeas in a dried-chile sauc
 * salt, to taste
 
 ## Procedure
-* Stem and seed the dried chiles. Toast them in a dry pan over medium heat until fragrant, 30-60sec per side. Don't let them blacken, or they'll turn bitter.
-* Cover the toasted chiles with boiling water and soak 20min, until soft. Drain, reserving about 250mL of the soaking liquid.
-* Blend the soaked chiles, the tomatoes with their juice, and the reserved soaking liquid until smooth. Add chipotles to taste: start with two peppers and 15mL (1T) of the adobo, and add more if you want more heat and smoke.
-* Heat the oil in a large heavy pot over medium heat. Cook the onions until soft and starting to brown, 8-10min. Add the garlic and cook 1min more. Stir in cumin and oregano and cook 30sec, until fragrant.
-* Add the chile purée and the Marmite. Simmer 10min, stirring often, until the sauce darkens and thickens slightly.
-* Add the kidney beans with their liquid and the drained chickpeas. Simmer uncovered, stirring occasionally, 30-45min, until thick. Add a splash of water if it gets too thick.
-* Season with salt, and more cumin and oregano, to taste.
+* Stem and seed chiles. Toast in a dry pan until fragrant, 30sec per side. Don't blacken.
+* Soak chiles in boiling water 20min. Drain, reserve 250mL liquid.
+* Blend chiles, tomatoes, reserved liquid, and chipotles to taste (start with two, plus 15mL adobo) until smooth.
+* In a large pot, cook onions in oil on medium until soft, 8-10min. Add garlic, cumin, oregano, cook 1min.
+* Add purée and Marmite, simmer 10min.
+* Add beans (with liquid) and chickpeas. Simmer uncovered 30-45min, until thick.
+* Salt to taste.
