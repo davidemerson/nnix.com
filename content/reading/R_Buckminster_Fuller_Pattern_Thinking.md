@@ -16,7 +16,7 @@ This book follows threads of translation in Fuller's artifacts, attempting to de
 
 This is a beautiful book, the illustrations and commentary are well cross referenced, and it's worth reading for anyone who is a Fuller reader. 
 
-I don't necessarily believe one requires such a careful analysis of the directionality and and relationships between ideas for Fuller's work, though. Perhaps this analysis is correct, but part of Fuller's appeal, to a reader of his work, is his wide ranging synthesis of subjects, not necessarily the picking apart of his sources.
+I don't necessarily believe one requires such a careful analysis of the directionality and relationships between ideas for Fuller's work, though. Perhaps this analysis is correct, but part of Fuller's appeal, to a reader of his work, is his wide ranging synthesis of subjects, not necessarily the picking apart of his sources.
 
 A lot of his work was experimental, and in a very risky way - some of his building concepts simply failed to be structurally sound, while others were unusually sound for their cost / weight of materials. This is to say that Fuller was not a person of small, safe steps. He was a person who'd devise synthesized from nature, say, and run with it, perhaps finding out that there was something to his understanding of the underlying foundational idea and perhaps finding out that he'd misunderstood the underlying foundational idea entirely.
 

@@ -13,7 +13,7 @@ description = "Recipe featuring 140g acorn flour"
 * 140g acorn flour
 * 100g white sugar
 * 57g brown sugar
-* 0.5T vanilla extract
+* 7.5mL vanilla extract (0.5T)
 * 227g unsalted butter (room temperature)
 * 128g all-purpose flour
 * 1g salt

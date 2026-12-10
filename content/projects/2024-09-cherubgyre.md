@@ -36,7 +36,7 @@ description = "anonymous community defense social network."
         </div>
         <div class="timeline-item">
             <div class="date">12 January 2025</div>
-            <div class="event">Optimized the Rust build process, becuase it's taking like 1600 seconds to make a build, and that's nutty. Got it down to 687 seconds, but I'm not totally impressed yet. Getting annoyed.</div>
+            <div class="event">Optimized the Rust build process, because it's taking like 1600 seconds to make a build, and that's nutty. Got it down to 687 seconds, but I'm not totally impressed yet. Getting annoyed.</div>
         </div>
         <div class="timeline-item">
             <div class="date">7 February 2025</div>
@@ -137,7 +137,7 @@ No identifying information is collected or stored by the system. This is intenti
 ## subscription
 {{ <img id="/images/cg/befriend.png" alt="when you're befriending someone, or managing your friends and followers" /> }}
 ### following (befriend)
-Users can follow each other by friendly name or by UID, either one. When a user attempts to to follow another user, the followed user will need to authorize the follower.
+Users can follow each other by friendly name or by UID, either one. When a user attempts to follow another user, the followed user will need to authorize the follower.
 ### unfollowing
 You can see who is following your status, and can remove them from following you, optionally banning them from refollowing you.
 

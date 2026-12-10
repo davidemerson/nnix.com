@@ -34,7 +34,7 @@ In 2021-2022 a small home on the site was demolished and the materials reused fo
 Stone for the surround of a wood heating system was purchased in January 2022. The stone came from the deconstruction of the Weatherford-Lane House, built in 1814.
 
 ## driveway & trails
-In December 2023, a driveway was cut to the build site, and trails cut and improved on the propoerty. The driveway has a switchback intended to be the correct radius for a second-gear fishtail on the way up.
+In December 2023, a driveway was cut to the build site, and trails cut and improved on the property. The driveway has a switchback intended to be the correct radius for a second-gear fishtail on the way up.
 
 ## bridge
 In December 2024, a large polymer culvert (and gravel) was installed in the creek at the build side to bridge the creek for vehicular traffic.
@@ -53,11 +53,11 @@ There are a few things I still need to resolve:
 
 ## Colyer Series
 (p. 69 in Soil Survey)
-> "The Colyer series consists of shallow, well drained, slowly permeable doils. These soils formed in material weathered from black, fissile shale. They are on narrow ridgetops and side slopes in the uplands, mainly in the northern part of the county. Slopes range from 12% to 50%. The soils are clayey-skeletal, mixed, mesic Lithic Dystrochrepts."
+> "The Colyer series consists of shallow, well drained, slowly permeable soils. These soils formed in material weathered from black, fissile shale. They are on narrow ridgetops and side slopes in the uplands, mainly in the northern part of the county. Slopes range from 12% to 50%. The soils are clayey-skeletal, mixed, mesic Lithic Dystrochrepts."
 
 ## Faywood Series
 (p. 72 in Soil Survey)
-> "The faywood series consists of moderately deep, well drained, moderately slowly permeable or slowly permeable soils. These soils formed in material weathered from limestone and mudstone interbeddded with thin layers of calcareous shale. They are on narrow ridgetops and side slopes in the uplands. Slopes range from 12% to 30%. The soils are fine, mixed, mesic Typic Hapludalfs."
+> "The faywood series consists of moderately deep, well drained, moderately slowly permeable or slowly permeable soils. These soils formed in material weathered from limestone and mudstone interbedded with thin layers of calcareous shale. They are on narrow ridgetops and side slopes in the uplands. Slopes range from 12% to 30%. The soils are fine, mixed, mesic Typic Hapludalfs."
 
 We also have Fairmount associations with the Faywood series indicated on the map,
 

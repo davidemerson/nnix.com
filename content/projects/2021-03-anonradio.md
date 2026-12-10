@@ -41,7 +41,7 @@ I record a single MP3 for the duration of my show with the filename
 format: yyyymmddhhmm_djvole.mp3 and use anonymous FTP to upload
 it to ftp://anonradio.net in the pub/incoming directory
 
-I include include a file called yyyymmddhhmm_djvole.meta that
+I include a file called yyyymmddhhmm_djvole.meta that
 has these fields:
 ```
 hhmmss:text:text:text:

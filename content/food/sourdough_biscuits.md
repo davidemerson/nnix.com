@@ -11,8 +11,8 @@ description = "Recipe featuring 120g all-purpose flour"
 
 ## Ingredients
 * 120g all-purpose flour
-* 2t baking powder
-* 0.75t salt
+* 8g baking powder (2t)
+* 4.5g salt (0.75t)
 * 113g (one stick) unsalted butter, cold
 * 227g sourdough starter
 

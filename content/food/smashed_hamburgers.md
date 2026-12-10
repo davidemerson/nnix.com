@@ -2,7 +2,7 @@
 title = "Smashed Hamburgers"
 slug = "smashed-hamburgers"
 date = 2025-06-26
-description = "Recipe featuring 2t mayonnaise"
+description = "Recipe featuring thin-smashed patties and a pickle-mayo sauce"
 [taxonomies]
   foodcategory = ["main"]
 +++
@@ -11,13 +11,13 @@ description = "Recipe featuring 2t mayonnaise"
 
 ## Sauce
 ### Ingredients
-* 2T mayonnaise
-* 1T minced shallot
-* 1.5t finely chopped dill pickles
-* 0.5t dill pickle brine
-* 1.5t ketchup
-* 0.125t sugar
-* 0.125t pepper
+* 28g mayonnaise (2T)
+* 10g minced shallot (1T)
+* 7g finely chopped dill pickles (1.5t)
+* 2.5mL dill pickle brine (0.5t)
+* 8g ketchup (1.5t)
+* 0.5g sugar (0.125t)
+* 0.3g pepper (0.125t)
 
 ### Procedure
 * Mix.

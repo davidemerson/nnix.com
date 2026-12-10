@@ -2,6 +2,7 @@
 title = "David's Vermouth"
 slug = "davids-vermouth"
 date = 2025-06-26
+aliases = ["/food/vermouth/"]
 description = "Recipe featuring star anise and white wine"
 [taxonomies]
   foodcategory = ["drinks"]
@@ -21,14 +22,14 @@ description = "Recipe featuring star anise and white wine"
 * peel of one lemon
 * peel of one orange
 * 1 (750mL) bottle of unoaked dry white wine (pinot grigio is fine)
-* 0.5C granulated sugar
+* 100g granulated sugar (0.5C)
 * 262g Spanish cream sherry
 
 ## Procedure
 * Pour half the bottle of wine into a medium saucepot, add all the spices and peels. Bring the mixture to a boil, then remove from heat.
-* (off heat) Pour the second half of the bottle into the saucepot, and the 262g cream sherry.
+* (off heat) Pour the second half of the bottle into the saucepot.
 * Stir the mixture, cover, and place in the refrigerator overnight (12hr).
-* Strain out all solids from the wine mixture using a a coffee filter.
-* Make a caramel out of the sugar: pour the dry sugar in a saucepot, stirring over medium heat to avoid sticking until it melts. Remove from heat, and allow the melted sugar to cool to 80F or less. Pour the brandy into the sugar, which may have seized, stirring over low heat and not allowing the temperature to rise above 130F at any point. This is a major pain in the neck.
+* Strain out all solids from the wine mixture using a coffee filter.
+* Make a caramel out of the sugar: pour the dry sugar in a saucepot, stirring over medium heat to avoid sticking until it melts. Remove from heat, and allow the melted sugar to cool to 80F or less. Pour the 262g cream sherry into the sugar, which may have seized, stirring over low heat and not allowing the temperature to rise above 130F at any point. This is a major pain in the neck.
 * Pour the caramel into the wine solution, and bottle this whole mix in something airtight for refrigerator storage.
 * Will keep a maximum of 30 days in the refrigerator.

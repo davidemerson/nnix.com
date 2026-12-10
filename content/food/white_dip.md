@@ -14,7 +14,7 @@ description = "Recipe featuring 450g large curd cottage cheese"
 * 180g small curd cottage cheese
 * 130g sharp cheddar, shredded
 * 40g scallion, fine chop white, medium chop green
-* 4 large cloves of galic, pressed
+* 4 large cloves of garlic, pressed
 * 1.00g black pepper, freshly ground
 * 2.00g fine grain salt
 
@@ -25,11 +25,11 @@ description = "Recipe featuring 450g large curd cottage cheese"
 # Original White Dip
 
 ## Ingredients
-* 1 pint "smooth and creamy" cottage cheese
-* 1 pint "small curd" cottage cheese
-* 8oz brick of jalapeno jack cheese
+* 454g "smooth and creamy" cottage cheese (1 pint)
+* 454g "small curd" cottage cheese (1 pint)
+* 227g brick of jalapeno jack cheese (8oz)
 * 1 bunch scallions
-* 0.25 tsp salt
+* 1.5g salt (0.25 tsp)
 * 4 garlic cloves
 * 0.5 jalapeno (fresh)
 * black pepper to taste

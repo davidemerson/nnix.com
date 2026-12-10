@@ -11,8 +11,8 @@ description = "Recipe featuring 946ml chicken stock or broth"
 
 ## Ingredients
 * 946mL chicken stock or broth
-* 5T unsalted butter
-* 3T olive oil
+* 70g unsalted butter (5T)
+* 45mL olive oil (3T)
 * 800g mixed mushrooms, fresh, sliced or chopped thin.
 * 200-250g yellow onion, finely chopped
 * 18g finely chopped garlic

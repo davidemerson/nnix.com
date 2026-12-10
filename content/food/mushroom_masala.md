@@ -21,11 +21,11 @@ description = "Recipe featuring 340g baby bella mushrooms (may be substituted fr
 * 2.37g cumin powder
 * 1.64g garam masala powder
 * 6g salt (may need to add salt later, but this is a safe amount)
-* 2 Tbsp butter
+* 28g butter (2 Tbsp)
 
 ## Procedure
 * Wash mushrooms. chop into bite size pieces, fairly large (they cook down)
-* In a blender, blend cashews and 2T water to make a smooth paste.
+* In a blender, blend cashews and 30mL (2T) water to make a smooth paste.
 * In the same blender or food processor jar, blend onion, garlic, and tomatoes into a puree.
 * Transfer puree to large iron pot.
 * Add all spices to pot, mix well.

@@ -28,11 +28,11 @@ I'll sync notes on this to emerson.farm entry in projects. It's of local interes
 
 ## Colyer series
 (p. 69 in Soil Survey)
-> "The Colyer series consists of shallow, well drained, slowly permeable doils. These soils formed in material weathered from black, fissile shale. They are on narrow ridgetops and side slopes in the uplands, mainly in the northern part of the county. Slopes range from 12% to 50%. The soils are clayey-skeletal, mixed, mesic Lithic Dystrochrepts."
+> "The Colyer series consists of shallow, well drained, slowly permeable soils. These soils formed in material weathered from black, fissile shale. They are on narrow ridgetops and side slopes in the uplands, mainly in the northern part of the county. Slopes range from 12% to 50%. The soils are clayey-skeletal, mixed, mesic Lithic Dystrochrepts."
 
 ## Faywood series
 (p. 72 in Soil Survey)
-> "The faywood series consists of moderately deep, well drained, moderately slowly permeable or slowly permeable soils. These soils formed in material weathered from limestone and mudstone interbeddded with thin layers of calcareous shale. They are on narrow ridgetops and side slopes in the uplands. Slopes range from 12% to 30%. The soils are fine, mixed, mesic Typic Hapludalfs."
+> "The faywood series consists of moderately deep, well drained, moderately slowly permeable or slowly permeable soils. These soils formed in material weathered from limestone and mudstone interbedded with thin layers of calcareous shale. They are on narrow ridgetops and side slopes in the uplands. Slopes range from 12% to 30%. The soils are fine, mixed, mesic Typic Hapludalfs."
 
 We also have Fairmount associations with the Faywood series indicated on the map,
 

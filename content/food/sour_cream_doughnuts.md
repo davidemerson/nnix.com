@@ -21,7 +21,7 @@ description = "Recipe featuring sour cream dough fried in squares and glazed"
 
 ### Glaze
 * 100g whole milk
-* 0.5t salt
+* 3g salt (0.5t)
 * 400g powdered sugar
 
 ## Procedure

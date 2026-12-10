@@ -16,23 +16,23 @@ description = "Recipe featuring tangzhong dough with cinnamon and cardamom filli
 ### Dough
 151g whole milk
 300g all purpose flour
-1t salt
+6g salt (1t)
 25g granulated sugar
-2t instant yeast
-57 unsalted butter, soft
+6g instant yeast (2t)
+57g unsalted butter, soft
 ### Filling
-1t butter, melted
+5g butter, melted (1t)
 107g brown sugar
-2Tbsp all purpose flour
-1.5Tbsp groung cinnamon
-1t ground cardamom
+15g all purpose flour (2Tbsp)
+12g ground cinnamon (1.5Tbsp)
+2g ground cardamom (1t)
 pinch salt
 ### Icing
 42g butter, melted, divided
-0.5t vanilla extract
+2.5mL vanilla extract (0.5t)
 pinch salt
 170g confectioners' sugar
-2Tbsp heavy cream, milk, or buttermilk
+30mL heavy cream, milk, or buttermilk (2Tbsp)
 
 ## Procedure
 (preheat oven to 375F)
@@ -49,5 +49,5 @@ Add the dough ingredients to the bowl with tangzhong in the order listed. Mix an
 * Slice into eight equal pieces.
 * Space the rolls 2"+ apart on a parchment lined baking sheet, tucking the tails underneath the rolls to hold them in place. Cover and let rise until puffy, 30-60min.
 * Bake the rolls in a 375F oven for 14-18min, until light golden brown.
-* Remove from the oven and brush with 1.5Tbsp melted butter (21g total, all rolls).
+* Remove from the oven and brush with 21g melted butter (1.5Tbsp, total for all rolls).
 * Mix the remaining (21g) butter into the icing, ice the rolls while warm.

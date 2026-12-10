@@ -16,7 +16,7 @@ It's Jungian, which I expected to be an impediment to relevance, but it was not,
 
 Not every reader is going to relate to every element of the middle passage Hollis illuminates, a lot of which involves independence from parents. Despite that, what's here is practical and broadly applicable.
 
-Core idea: midelife is the collapse of a provisional identity. In the first part of your life, he asserts that you assemble a self out of what family and culture demanded, layered over reflexive strategies formed around early experience
+Core idea: midlife is the collapse of a provisional identity. In the first part of your life, he asserts that you assemble a self out of what family and culture demanded, layered over reflexive strategies formed around early experience
 
  (his recurring framing is the child's sense of being either overwhelmed or abandoned, and the lifelong compensations that follow).
  

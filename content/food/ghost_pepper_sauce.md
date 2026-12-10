@@ -2,7 +2,7 @@
 title = "Ghost Pepper Sauce"
 slug = "ghost-pepper-sauce"
 date = 2025-06-26
-description = "Recipe featuring 1t olive oil"
+description = "Recipe featuring bhut jolokia peppers"
 [taxonomies]
   foodcategory = ["dips-spreads"]
 +++
@@ -14,13 +14,13 @@ This is an excellent way to use a harvest of ghost peppers, which are abundant. 
 This recipe scales well, and you'll likely have far more than six peppers if you have even one plant.
 
 ## Ingredients
-* 1T Olive Oil
+* 15mL Olive Oil (1T)
 * 6 bhut jolokia peppers, destemmed and chopped
 * 1 small onion, diced
 * 2 medium tomatoes, chopped
-* 2t red wine vinegar
-* 1t salt
-* 0.5C water
+* 10mL red wine vinegar (2t)
+* 6g salt (1t)
+* 120mL water (0.5C)
 
 ## Procedure
 * Heat oil in pan on medium high and add peppers and onions. Allow onions to brown while stirring, about 5min

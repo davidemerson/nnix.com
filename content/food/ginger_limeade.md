@@ -15,7 +15,7 @@ description = "Recipe featuring 150ml lime juice"
 * 150mL Lime Juice, about eight limes
 * 125g Granulated Sugar
 * 1180mL Filtered Water
-* (optional) 2T Powdered Ginger
+* (optional) ~11g Powdered Ginger (2T)
 
 ### Procedure
 * Mix everything, shake well, leave in refrigerator overnight. Shake again before serving to agitate ginger.

@@ -2,6 +2,7 @@
 title = "Steak"
 slug = "steak"
 date = 2025-06-26
+aliases = ["/food/black-blue-ny-strip/"]
 description = "Recipe featuring top loin or ny strip roast cut into steaks"
 [taxonomies]
   foodcategory = ["main"]

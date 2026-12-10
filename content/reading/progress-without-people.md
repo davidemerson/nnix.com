@@ -15,6 +15,6 @@ The Luddites were misunderstood, and did not hate technology so much as object t
 
 If you had not considered (as I had not) that this was the Luddite cause, essentially an objection to management methods, this book will be interesting to you.
 
-Beyond the reinterpretatino of history, which is well supported and argued, this book provides little in the way of a solution to every form of knowledge work disappearing soon.
+Beyond the reinterpretation of history, which is well supported and argued, this book provides little in the way of a solution to every form of knowledge work disappearing soon.
 
 I have confidence that humans will manage to turn an opportunity into a societal catastrophe when it comes to Artificial Intelligence.

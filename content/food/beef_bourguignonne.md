@@ -16,9 +16,9 @@ description = "Recipe featuring 750ml red wine (beaujolais-villages works well)"
 * five medium onions
 * two stalks celery
 * two cloves garlic
-* 4 Tablespoons butter
-* 1 Tablespoon tomato paste
-* 2 Tablespoons flour
+* 56g butter (4T)
+* 16g tomato paste (1T)
+* 15g flour (2T)
 * 125g salt pork or bacon
 * four sprigs thyme
 * four sprigs parsley
@@ -29,12 +29,12 @@ description = "Recipe featuring 750ml red wine (beaujolais-villages works well)"
 ## Procedure
 * Make a bouquet garni: wrap peppercorns, parsley, thyme, and bay leaves in cheesecloth and tie to ensure they don't escape.
 * Skin onions but leave them whole.
-* Chop bacon or salt pork coarsley.
+* Chop bacon or salt pork coarsely.
 * Cut beef chuck roast into pieces about the size of a golf ball (something you'd want to eat in two bites).
 * Place cut beef chuck roast pieces on paper towel to dry, pat dry all sides. and leave on paper towel until needed.
 * Peel and section carrots.
 * Chop celery.
-* In a large cast iron pot over medium-high heat, melt four tablespoons of butter and fry the salt pork or bacon until lightly brown.
+* In a large cast iron pot over medium-high heat, melt the butter and fry the salt pork or bacon until lightly brown.
 * Remove the salt pork/bacon, leaving the fat. In the fat over medium-high temperature, brown the whole onions, just the ends will be fine. Remove the onions.
 * Brown the beef chuck roast pieces in the same fat.
 * When meat is brown on all sides, turn heat to low and re-add onion, carrots, celery, bouquet garni. Cover and simmer 20min.

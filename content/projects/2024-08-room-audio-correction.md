@@ -47,7 +47,7 @@ It's easy to miss the forest for the trees doing this. The goals here are as fol
 4. We'll develop a two-channel DIRAC filter on the integrated system to do a final room correction and equalization.
 
 # bass measurements
-First, follow these instructions to determine the correction requires for your subwooder channels.
+First, follow these instructions to determine the correction required for your subwoofer channels.
 
 [Follow these instructions](https://www.minidsp.com/applications/subwoofer-tuning/dual-sub-with-mso)
 

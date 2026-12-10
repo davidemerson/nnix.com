@@ -16,7 +16,7 @@ description = "Recipe featuring 200g walnuts"
 * 90g Semi-Sweet Chocolate Chips
 * 50g Shredded or Flaked Coconut
 * 60g Oats
-* 0.5t Kosher Salt
+* 1.5g Kosher Salt (0.5t)
 * 150g Maple Syrup
 * 8g Vanilla Extract
 

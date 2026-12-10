@@ -5,7 +5,7 @@ date = 2025-09-22
 # empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
-  authorname = [" Wistawa, Szymborska"]
+  authorname = ["Szymborska, Wisława"]
   pubyear = ["1997"]
 +++
 

@@ -13,20 +13,20 @@ description = "Recipe featuring instant pot chicken in a spiced tomato cream sau
 ### Main pot
 * 396g canned tomatoes
 * 5-6 cloves garlic
-* 2t minced ginger
-* 1t turmeric
-* 1t cayenne pepper
-* 1t smoked paprika
-* 1t kosher salt
-* 1t garam masala
-* 1t ground cumin
-* 1/4t ghost pepper powder
-* 1lb boneless chicken (whatever)
+* 10g minced ginger (2t)
+* 3g turmeric (1t)
+* 2g cayenne pepper (1t)
+* 2g smoked paprika (1t)
+* 3g kosher salt (1t)
+* 2g garam masala (1t)
+* 2g ground cumin (1t)
+* 0.5g ghost pepper powder (1/4t)
+* 450g boneless chicken (whatever)
 
 ### Sauce finishing
 * 120g heavy cream
 * 113g (usually 1 stick) butter
-* 1t garam masala
+* 2g garam masala (1t)
 * chopped cilantro for garnish
 
 ## Procedure
