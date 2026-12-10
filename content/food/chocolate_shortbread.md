@@ -1,5 +1,5 @@
 +++
-title = "Chocolate Shortbread"
+title = "World Peace Cookies"
 slug = "chocolate-shortbread"
 date = 2025-06-26
 description = "Recipe featuring Dorie Greenspan's world peace cookies with rye and cocoa nibs"
@@ -7,11 +7,10 @@ description = "Recipe featuring Dorie Greenspan's world peace cookies with rye a
   foodcategory = ["desserts-snacks"]
 +++
 
-# Dorie Greenspan's World Peace Cookies 2.0
 
-These are a chocolate shortbread cookie, of sorts.
+Dorie Greenspan's World Peace Cookies 2.0: a chocolate shortbread cookie, of sorts.
 
-# Ingredients
+## Ingredients
 * 1 cup (136 grams) all-purpose flour
 * ½ cup (60 grams) rye flour
 * ⅓ cup (30 grams) Dutch-processed cocoa (I prefer Valrhona)
@@ -27,7 +26,7 @@ These are a chocolate shortbread cookie, of sorts.
 * ½ cup (15 grams) freeze-dried raspberries, coarsely chopped or broken
 * Maldon or other flaky sea salt for sprinkling (optional)
 
-# Procedure
+## Procedure
 Sift both flours, the cocoa and baking soda together into a bowl; whisk to blend.
 
 Working in the bowl of a stand mixer fitted with the paddle attachment, or in a large bowl with a hand mixer, beat the butter and both sugars together on medium speed until smooth, about 3 minutes. Beat in the salt, piment d'Espelette or cayenne and vanilla. Turn off the mixer, add the dry ingredients all at once and pulse to start the blending. When the risk of a flour storm has passed, beat on low speed until the dough forms big, moist curds—this can take a couple of minutes, so don't be afraid to keep mixing. Toss in the chocolate pieces, nibs and raspberries and mix to incorporate. Sometimes the dough comes together and cleans the sides of the bowl and sometimes it crumbles—it'll be fine no matter what.

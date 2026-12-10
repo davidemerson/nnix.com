@@ -7,7 +7,6 @@ description = "Recipe featuring sourdough starter"
   foodcategory = ["bread-pastry"]
 +++
 
-# Denser Sourdough Bread
 
 ## Ingredients
 * 227g sourdough starter

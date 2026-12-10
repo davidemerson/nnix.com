@@ -1,7 +1,7 @@
 {% extends "index.html" %}
 
 {% block content %}
-<div><a href=".."><<<</a></div>
+<div><a href=".." aria-label="up one level">&lt;&lt;&lt;</a></div>
 <h1 class="title">all by {{ taxonomy.name }}</h1>
 <ul class="spaced">
 {% for term in terms %}

@@ -7,7 +7,6 @@ description = "Recipe featuring 946ml chicken stock or broth"
   foodcategory = ["main"]
 +++
 
-# Mushroom Risotto
 
 ## Ingredients
 * 946mL chicken stock or broth

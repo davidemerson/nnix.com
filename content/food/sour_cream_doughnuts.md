@@ -7,7 +7,6 @@ description = "Recipe featuring sour cream dough fried in squares and glazed"
   foodcategory = ["bread-pastry"]
 +++
 
-# Sour Cream Doughnuts
 
 ## Ingredients
 ### Doughnuts

@@ -7,7 +7,6 @@ description = "Recipe featuring fresh acorns for making flour"
   foodcategory = ["bread-pastry"]
 +++
 
-# Acorn Flour
 
 ## Ingredients
 * Some Acorns. As fresh off the tree as you can (not ones that are sprouted or cracked or have been on the ground a few days).

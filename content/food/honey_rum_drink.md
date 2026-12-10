@@ -1,5 +1,5 @@
 +++
-title = "Honey Rum Drink"
+title = "Honey-Rum Drink"
 slug = "honey-rum-drink"
 date = 2025-06-26
 description = "Recipe featuring white rum, honey, lemon, and angostura"
@@ -7,7 +7,6 @@ description = "Recipe featuring white rum, honey, lemon, and angostura"
   foodcategory = ["drinks"]
 +++
 
-# David's Honey-Rum Drink
 
 I use this to get rid of excess white rum, which I don't really enjoy. Honey and lemon and angostura make it a lot tastier, though, and the rum acts as a very good solvent for all this.
 

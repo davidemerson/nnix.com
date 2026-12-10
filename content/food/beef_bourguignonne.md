@@ -7,7 +7,6 @@ description = "Recipe featuring 750ml red wine (beaujolais-villages works well)"
   foodcategory = ["main"]
 +++
 
-# Beef Bourguignonne
 
 ## Ingredients
 * 1.5kg beef chuck roast

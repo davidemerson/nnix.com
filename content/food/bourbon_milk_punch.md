@@ -7,7 +7,6 @@ description = "Recipe featuring 2 oz bourbon"
   foodcategory = ["drinks"]
 +++
 
-# Bourbon Milk Punch
 
 ## Ingredients
 * 2 oz bourbon

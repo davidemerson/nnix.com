@@ -19,5 +19,5 @@ Herein are numerous gaps and omissions.
 </ul>
 <br>
 <br>
-<img class="smallfeature" src="/images/fdcp_block_mold.png" alt="a concrete block in a mold, exploded view"/>
+<img class="smallfeature" src="/images/fdcp_block_mold.png" alt="a concrete block in a mold, exploded view" width="1401" height="1201"/>
 

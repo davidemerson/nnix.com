@@ -7,7 +7,6 @@ description = "Recipe featuring 200g walnuts"
   foodcategory = ["desserts-snacks"]
 +++
 
-# Nut Granola Bars
 
 ## Ingredients
 * 200g Walnuts, Almonds, or Peanuts, Coarsely Chopped

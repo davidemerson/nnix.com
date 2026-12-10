@@ -2,7 +2,8 @@
 
 {% component img(id: string, alt: string = "", class: string = "", caption: string = "") %}
 <div {% if class %}class="{{class}}"{% endif %}>
-  <img src="{{id}}" {% if alt %}alt="{{alt}}"{% endif %} loading="lazy">
+  {% set meta = get_image_metadata(path=id, allow_missing=true) %}
+  <img src="{{id}}" alt="{{alt}}"{% if meta %} width="{{ meta.width }}" height="{{ meta.height }}"{% endif %} loading="lazy">
   {% if caption %}<div class="caption">{{caption}}</div>{% endif %}
 </div>
 {% endcomponent img %}

@@ -7,7 +7,6 @@ description = "Recipe featuring 2oz rye"
   foodcategory = ["drinks"]
 +++
 
-# Toronto
 
 ## Ingredients
 * 2oz rye

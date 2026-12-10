@@ -7,7 +7,6 @@ description = "Recipe featuring 450g (4 sticks) unsalted butter"
   foodcategory = ["desserts-snacks"]
 +++
 
-# Chocolate Chip Cookies
 
 ## David's Recipe, With Butter
 ### Ingredients

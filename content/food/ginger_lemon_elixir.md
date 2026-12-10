@@ -1,5 +1,5 @@
 +++
-title = "Ginger Lemon Elixir"
+title = "Ginger-Lemon Elixir"
 slug = "ginger-lemon-elixir"
 date = 2025-06-26
 description = "Recipe featuring lemon juice, fresh ginger, and mint"
@@ -7,7 +7,6 @@ description = "Recipe featuring lemon juice, fresh ginger, and mint"
   foodcategory = ["drinks"]
 +++
 
-# Ginger-Lemon Elixir
 
 ## Ingredients
 * 590mL lemon juice (2.5C), from about 16 lemons

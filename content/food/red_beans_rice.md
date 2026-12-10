@@ -1,5 +1,5 @@
 +++
-title = "Red Beans Rice"
+title = "Red Beans & Rice"
 slug = "red-beans-rice"
 date = 2025-06-26
 description = "Recipe featuring 454g red kidney beans"
@@ -7,7 +7,6 @@ description = "Recipe featuring 454g red kidney beans"
   foodcategory = ["main"]
 +++
 
-# Red Beans & Rice
 
 ## Ingredients
 * 454g red kidney beans, dry (1 pound)

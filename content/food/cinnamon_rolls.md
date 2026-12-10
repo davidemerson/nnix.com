@@ -1,5 +1,5 @@
 +++
-title = "Cinnamon Rolls"
+title = "Fluffy Cinnamon Rolls"
 slug = "cinnamon-rolls"
 date = 2025-06-26
 description = "Recipe featuring tangzhong dough with cinnamon and cardamom filling"
@@ -7,7 +7,6 @@ description = "Recipe featuring tangzhong dough with cinnamon and cardamom filli
   foodcategory = ["desserts-snacks"]
 +++
 
-# Cinnamon Rolls, Fluffy
 
 ## Ingredients
 ### Tangzhong

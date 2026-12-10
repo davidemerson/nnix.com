@@ -1,5 +1,5 @@
 +++
-title = "High Hydration Sourdough"
+title = "Sourdough Bread, 75% Hydration"
 slug = "high-hydration-sourdough"
 date = 2025-06-26
 description = "Recipe featuring 900g white bread flour"
@@ -7,7 +7,6 @@ description = "Recipe featuring 900g white bread flour"
   foodcategory = ["bread-pastry"]
 +++
 
-# Sourdough Bread, 75% Hydration
 
 ## Ingredients
 * 900g white bread flour

@@ -7,7 +7,6 @@ description = "Recipe featuring 3 small tomatoes"
   foodcategory = ["main"]
 +++
 
-# Lentils
 
 ## Ingredients
 * 3 small tomatoes

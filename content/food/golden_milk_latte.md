@@ -7,7 +7,6 @@ description = "Recipe featuring 500ml oat milk"
   foodcategory = ["drinks"]
 +++
 
-# Golden Milk Latte
 
 ## Ingredients
 * 500mL Oat Milk, Kirkland or Oatly

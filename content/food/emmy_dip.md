@@ -1,5 +1,5 @@
 +++
-title = "Emmy Dip"
+title = "Emmy's Dip"
 slug = "emmy-dip"
 date = 2025-06-26
 description = "Recipe featuring 225g cream cheese"
@@ -7,7 +7,6 @@ description = "Recipe featuring 225g cream cheese"
   foodcategory = ["dips-spreads"]
 +++
 
-# Emmy's Dip
 
 ## Ingredients
 * 225g Cream Cheese

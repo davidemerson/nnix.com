@@ -7,7 +7,6 @@ description = "Recipe featuring instant pot chicken in a spiced tomato cream sau
   foodcategory = ["main"]
 +++
 
-# Butter Chicken
 
 ## Ingredients
 ### Main pot

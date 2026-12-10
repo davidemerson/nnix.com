@@ -7,7 +7,6 @@ description = "Recipe featuring challah soaked in a spiced custard"
   foodcategory = ["main"]
 +++
 
-# French Toast
 
 ## Ingredients
 * 1g ground nutmeg (0.5t)

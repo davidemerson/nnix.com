@@ -7,7 +7,6 @@ description = "Recipe featuring ground beef with a ketchup and coriander glaze"
   foodcategory = ["main"]
 +++
 
-# Meat Loaf
 
 ## Ingredients
 ### Meat

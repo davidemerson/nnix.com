@@ -15,11 +15,30 @@
 <meta name="theme-color" content="#f2f2f2">
 <!-- opengraph and favicons -->
 
-<meta name="robots" content="index, follow">
+{% set is_404 = not page?.permalink and not section?.permalink and not taxonomy?.name %}
+<meta name="robots" content="{% if is_404 %}noindex{% else %}index, follow{% endif %}">
+{% set tax_labels = {"authorname": "author", "pubyear": "published", "readstate": "status", "recommender": "recommended by", "rating": "rating", "foodcategory": "food"} %}
 {% set title = page?.title or section?.title or config.title %}
 {% set author = page?.extra?.author or section?.extra?.author or config.extra.author %}
-{% set description = (page?.description or section?.description or config.description) | truncate(length=150) %}
-{% set url = page?.permalink or section?.permalink or config.base_url %}
+{% set description = page?.description or section?.description or config.description %}
+{% if taxonomy?.name %}
+  {% set tax_label = tax_labels[taxonomy.name] or taxonomy.name %}
+  {% if term?.name %}
+    {% set title = term.name ~ " · " ~ tax_label %}
+    {% if taxonomy.name == "foodcategory" %}
+      {% set title = (config.extra.food_categories[term.name] or term.name) ~ " · " ~ tax_label %}
+      {% set description = "Recipes in " ~ (config.extra.food_categories[term.name] or term.name) ~ " on nnix.com." %}
+    {% else %}
+      {% set description = "Books on nnix.com, " ~ tax_label ~ ": " ~ term.name ~ " (" ~ term.pages | length ~ ")." %}
+    {% endif %}
+  {% else %}
+    {% set title = "all by " ~ tax_label %}
+    {% set description = "Every " ~ tax_label ~ " on nnix.com, with page counts." %}
+  {% endif %}
+{% endif %}
+{% if is_404 %}{% set title = "404 · " ~ config.title %}{% endif %}
+{% set description = description | truncate(length=150) %}
+{% set url = page?.permalink or section?.permalink or current_url or config.base_url %}
 {% if title %}
 <title>{{ title }}</title>
 {% endif %}
@@ -33,7 +52,12 @@
 {% if description %}
 <meta name="description" content="{{ description }}">
 {% endif %}
+{% if page?.permalink %}
+<meta property="og:type" content="article">
+{% if page.date %}<meta property="article:published_time" content="{{ page.date }}">{% endif %}
+{% else %}
 <meta property="og:type" content="website">
+{% endif %}
 <meta property="og:url" content="{{ url | safe }}">
 {% if title %}
 <meta property="og:site_name" content="{{ config.title }}">
@@ -44,7 +68,7 @@
 {% if description %}
 <meta property="og:description" content="{{ description }}">
 {% endif %}
-<link rel="canonical" href="{{ url | safe }}">
+{% if not is_404 %}<link rel="canonical" href="{{ url | safe }}">{% endif %}
 {% endblock metatags %}
 
 {% block css %}
@@ -53,9 +77,9 @@
 
 <script type="application/ld+json">
 {"name":"nnix",
-"description":"{{ description }}",
-"@type":"WebSite",
-"url":"{{ url | safe }}",
+"description":{{ description | json_encode | safe }},
+"@type":"{% if url == config.base_url or url == config.base_url ~ '/' %}WebSite{% else %}WebPage{% endif %}",
+"url":{{ url | json_encode | safe }},
 "sameAs" : [
    "https://davidemerson.com",
    "https://nnix.com",
@@ -65,7 +89,7 @@
    "https://github.com/davidemerson",
    "https://merveilles.town/@d"
    ],
-"headline":"{{ title }}",
+"headline":{{ title | json_encode | safe }},
 "@context":"http://schema.org"}</script>
 <style>* { cursor: url("/icons/cursor.png"), auto; } </style>
 <meta name="format-detection" content="telephone=no">

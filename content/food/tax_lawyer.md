@@ -1,5 +1,5 @@
 +++
-title = "Tax Lawyer"
+title = "The Tax Lawyer"
 slug = "tax-lawyer"
 date = 2025-06-26
 description = "Recipe featuring 2 oz genever"
@@ -7,7 +7,6 @@ description = "Recipe featuring 2 oz genever"
   foodcategory = ["drinks"]
 +++
 
-# The Tax Lawyer
 
 ## Ingredients
 * 2 oz Genever

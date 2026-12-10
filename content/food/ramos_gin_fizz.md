@@ -7,7 +7,6 @@ description = "Recipe featuring 2 ounces gin (old tom gin if you can get it)"
   foodcategory = ["drinks"]
 +++
 
-# Ramos Gin Fizz
 
 ## Ingredients
 * 2 ounces gin (Old Tom gin if you can get it)

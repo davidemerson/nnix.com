@@ -7,7 +7,6 @@ description = "Recipe featuring bhut jolokia peppers"
   foodcategory = ["dips-spreads"]
 +++
 
-# Ghost Pepper Sauce
 
 This is an excellent way to use a harvest of ghost peppers, which are abundant. The smell of this sauce when cooking is extraordinary, though I would recommend cooking it outdoors on a portable burner.
 

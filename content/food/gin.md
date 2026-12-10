@@ -7,7 +7,6 @@ description = "Recipe featuring 750ml vodka (russian standard)"
   foodcategory = ["drinks"]
 +++
 
-# Gin
 
 *Inspired by [100r gin](gemini://gemini.circumlunar.space/users/hundredrabbits/gin.gmi)*
 

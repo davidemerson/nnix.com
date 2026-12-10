@@ -8,7 +8,6 @@ description = "Recipe featuring star anise and white wine"
   foodcategory = ["drinks"]
 +++
 
-# David's Vermouth
 
 ## Ingredients
 * 5.87g star anise, crumbled by hand

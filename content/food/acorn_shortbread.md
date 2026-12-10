@@ -7,7 +7,6 @@ description = "Recipe featuring 140g acorn flour"
   foodcategory = ["desserts-snacks"]
 +++
 
-# Acorn Shortbread
 
 ## Ingredients
 * 140g acorn flour

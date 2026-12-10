@@ -7,7 +7,6 @@ description = "Recipe featuring 150ml lime juice"
   foodcategory = ["drinks"]
 +++
 
-# Limeade or Ginger Limeade
 
 ## Using Ginger Powder
 

@@ -7,7 +7,6 @@ description = "Recipe featuring 120g all-purpose flour"
   foodcategory = ["bread-pastry"]
 +++
 
-# Sourdough Biscuits
 
 ## Ingredients
 * 120g all-purpose flour

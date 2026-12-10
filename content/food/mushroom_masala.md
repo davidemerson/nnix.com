@@ -7,7 +7,6 @@ description = "Recipe featuring 340g baby bella mushrooms (may be substituted fr
   foodcategory = ["main"]
 +++
 
-# Mushroom Masala
 
 ## Ingredients
 * 340g Baby Bella Mushrooms (may be substituted freely)

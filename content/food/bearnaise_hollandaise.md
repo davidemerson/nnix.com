@@ -7,7 +7,6 @@ description = "Recipe featuring 5 egg yolks"
   foodcategory = ["main"]
 +++
 
-# Sauces Béarnaise & Hollandaise
 
 ## Béarnaise
 

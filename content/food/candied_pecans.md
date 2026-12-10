@@ -7,7 +7,6 @@ description = "Recipe featuring 454g pecans"
   foodcategory = ["desserts-snacks"]
 +++
 
-# Candied Pecans
 
 ## Ingredients
 * 454g pecans (1lb)

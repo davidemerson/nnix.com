@@ -7,7 +7,6 @@ description = "Recipe featuring 125g oats"
   foodcategory = ["desserts-snacks"]
 +++
 
-# Coconut Power Bars
 
 ## Ingredients
 * 125g oats

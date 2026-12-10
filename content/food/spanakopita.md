@@ -8,9 +8,8 @@ description = "Recipe featuring spinach, feta, and oiled filo"
   foodcategory = ["main"]
 +++
 
-# Spanakopita
 
-# Ingredients
+## Ingredients
 * 30mL olive oil (2 Tbs)
 * 320g minced onion (2 cups)
 * 3g salt (1/2 tsp)
@@ -26,7 +25,7 @@ description = "Recipe featuring spinach, feta, and oiled filo"
 * 454g filo pastry leaves (1 lb, approx. 20 leaves)
 * Fennel Seeds
 
-# Procedure
+## Procedure
 * Preheat oven to 375 F. Oil a 9 by 13 inch baking pan.
 * Heat the 30mL olive oil in a Dutch oven. Add onion, salt, and herbs, and sauté for about 5 minutes, or until the onion softens. Add spinach, turn up the heat, and cook, stirring, until the spinach wilts (5 to 8 minutes). Stir in the garlic.
 Sprinkle in the flour, stir, and cook over medium heat 2 to 3 more minutes. Remove from heat.

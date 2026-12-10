@@ -7,7 +7,6 @@ description = "Recipe featuring 200g fresh mint"
   foodcategory = ["drinks"]
 +++
 
-# Mint Ginger Iced Tea
 
 ## Ingredients
 * 200g fresh mint, stems and leaves, roughly chopped and cleaned.

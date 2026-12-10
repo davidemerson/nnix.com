@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div><a href=".."><<<</a></div>
+<div><a href=".." aria-label="up one level">&lt;&lt;&lt;</a></div>
 
 <h1>{{ page.title }}</h1>
 <p class="dated"><time datetime="{{ page.date }}">↻ {{ page.date }}</time></p>
@@ -37,19 +37,20 @@
     {% if page.taxonomies.authorname and page.taxonomies.authorname | length > 0 %}
     <tr>
         <td><b>Author</b></td>
-        <td>{{ page.taxonomies.authorname[0] }}</td>
+        <td><a href="{{ get_taxonomy_url(kind="authorname", term=page.taxonomies.authorname[0]) }}">{{ page.taxonomies.authorname[0] }}</a></td>
     </tr>
     {% endif %}
     {% if page.taxonomies.pubyear and page.taxonomies.pubyear | length > 0 %}
     <tr>
         <td><b>Published</b></td>
-        <td>{{ page.taxonomies.pubyear[0] }}</td>
+        <td><a href="{{ get_taxonomy_url(kind="pubyear", term=page.taxonomies.pubyear[0]) }}">{{ page.taxonomies.pubyear[0] }}</a></td>
     </tr>
     {% endif %}
     {% if page.taxonomies.readstate and page.taxonomies.readstate | length > 0 %}
     <tr>
         <td><b>Status</b></td>
-        <td>{{ page.taxonomies.readstate[0] }}</td>
+        {% set state = page.taxonomies.readstate[0] %}
+        <td>{% if state == "queue" %}on my list{% elif state == "reading" %}reading now{% else %}{{ state }}{% endif %}</td>
     </tr>
     {% endif %}
     {% if page.taxonomies.recommender and page.taxonomies.recommender | length > 0 %}
@@ -65,7 +66,7 @@
     {% if page.taxonomies.rating and page.taxonomies.rating | length > 0 %}
     <tr>
         <td><b>Rating</b></td>
-        <td>{{ page.taxonomies.rating[0] }}/5</td>
+        <td><a href="{{ get_taxonomy_url(kind="rating", term=page.taxonomies.rating[0]) }}">{% if page.taxonomies.rating[0] == "NR" %}not rated{% else %}{{ page.taxonomies.rating[0] }}/5{% endif %}</a></td>
     </tr>
     {% endif %}
 </table>

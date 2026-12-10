@@ -7,7 +7,6 @@ description = "Recipe featuring 1 oz genever"
   foodcategory = ["drinks"]
 +++
 
-# Dutch Connection
 
 ## Ingredients
 * 1 oz genever

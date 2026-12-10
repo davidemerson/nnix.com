@@ -7,7 +7,6 @@ description = "Recipe featuring tequila, mezcal, and orange liqueur"
   foodcategory = ["drinks"]
 +++
 
-# Margarita
 
 ## Ingredients
 - 1oz tequila

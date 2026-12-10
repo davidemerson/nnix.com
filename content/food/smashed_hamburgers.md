@@ -7,7 +7,6 @@ description = "Recipe featuring thin-smashed patties and a pickle-mayo sauce"
   foodcategory = ["main"]
 +++
 
-# Smashed Hamburgers
 
 ## Sauce
 ### Ingredients

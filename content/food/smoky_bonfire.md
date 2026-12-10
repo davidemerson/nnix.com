@@ -7,7 +7,7 @@ description = "Recipe featuring 6oz smoked corn whiskey from tenth ward distille
   foodcategory = ["drinks"]
 +++
 
-# Smoky Bonfire
+
 ## Ingredients
 * 6oz Smoked Corn Whiskey from Tenth Ward Distillery (or some appropriate blended scotch)
 * juice of 1 lemon
