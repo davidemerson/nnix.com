@@ -1,8 +1,7 @@
 +++
 title = "The Monocle Companion Fifty Ideas Better Cities"
+description = "The Monocle Companion Fifty Ideas Better Cities by Monocle Editorial Team (2020). On my reading list."
 date = 2024-01-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Team, Monocle Editorial"]

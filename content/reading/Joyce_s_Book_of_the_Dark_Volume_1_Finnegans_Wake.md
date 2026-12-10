@@ -1,8 +1,7 @@
 +++
 title = "Joyce's Book of the Dark, Volume 1: Finnegans Wake"
+description = "Joyce's Book of the Dark, Volume 1: Finnegans Wake by John Bishop (1986). A strong collection of literature on FW."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Bishop, John"]

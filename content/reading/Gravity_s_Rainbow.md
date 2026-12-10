@@ -1,8 +1,7 @@
 +++
 title = "Gravity's Rainbow"
+description = "Gravity's Rainbow by Thomas Pynchon (1973). A book which doesn't deserve its reputation as obtuse, but does deserve its reputation as dense."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Pynchon, Thomas"]

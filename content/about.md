@@ -1,5 +1,6 @@
 +++
 title = "about"
+description = "About David Emerson and nnix.com: a personal site for projects, reading notes, and recipes."
 template = "page.html"
 +++
 

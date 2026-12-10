@@ -1,8 +1,7 @@
 +++
 title = "The Engineering Leader: Strategies for Scaling Teams and Yourself"
+description = "The Engineering Leader: Strategies for Scaling Teams and Yourself by Cate Huston (2021). I didn't care for this book."
 date = 2024-09-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Huston, Cate"]

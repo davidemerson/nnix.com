@@ -1,8 +1,7 @@
 +++
 title = "Id-Grids and Ego-Graphs"
+description = "Id-Grids and Ego-Graphs by Jacob Dracher (1978). On my reading list."
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Dracher, Jacob"]

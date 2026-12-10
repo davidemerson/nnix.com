@@ -1,8 +1,7 @@
 +++
 title = "The Way of Integrity"
+description = "The Way of Integrity by Martha Beck (2021). Beck's references to Dante are tenuous at worst and unspecial at best."
 date = 2024-11-15
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Beck, Martha"]

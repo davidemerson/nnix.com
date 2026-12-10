@@ -1,8 +1,7 @@
 +++
 title = "McSweeney's #79"
+description = "McSweeney's #79 (2025)."
 date = 2025-08-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Various"]

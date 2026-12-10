@@ -1,8 +1,7 @@
 +++
 title = "Ishmael"
+description = "Ishmael by Daniel Quinn (1992). This book needs to be 2/3rds shorter than it is."
 date = 2025-01-07
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Quinn, Daniel"]

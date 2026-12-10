@@ -1,8 +1,7 @@
 +++
 title = "East of Eden"
+description = "East of Eden by John Steinbeck (1952). East of Eden is one of the best books I have read."
 date = 2025-08-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Steinbeck, John"]

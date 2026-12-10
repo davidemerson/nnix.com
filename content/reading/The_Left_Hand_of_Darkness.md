@@ -1,8 +1,7 @@
 +++
 title = "The Left Hand of Darkness"
+description = "The Left Hand of Darkness by Ursula K. Le Guin (1969). Cool book."
 date = 2025-04-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Le Guin, Ursula K."]

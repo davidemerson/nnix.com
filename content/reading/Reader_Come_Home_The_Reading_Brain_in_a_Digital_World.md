@@ -1,8 +1,7 @@
 +++
 title = "Reader, Come Home: The Reading Brain in a Digital World"
+description = "Reader, Come Home: The Reading Brain in a Digital World by Maryanne Wolf (2018)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Wolf, Maryanne"]

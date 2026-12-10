@@ -1,8 +1,7 @@
 +++
 title = "The Middle Passage: From Misery to Meaning in Midlife"
+description = "The Middle Passage: From Misery to Meaning in Midlife by James Hollis (1993). Extremely compact."
 date = 2026-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Hollis, James"]

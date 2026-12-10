@@ -1,8 +1,7 @@
 +++
 title = "Porsche: The Legendary Models"
+description = "Porsche: The Legendary Models by Andrea Rapelli (2023). A low-effort auto book which regurgitates some worn history, finds a few (some good) real photos for the first pages, and then launches in to a…"
 date = 2025-05-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Rapelli, Andrea"]

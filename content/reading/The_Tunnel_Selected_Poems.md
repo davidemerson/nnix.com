@@ -1,8 +1,7 @@
 +++
 title = "The Tunnel: Selected Poems"
+description = "The Tunnel: Selected Poems by Russell Edson (1994). Man, this poetry is excellent."
 date = 2011-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Edson, Russell"]

@@ -1,8 +1,7 @@
 +++
 title = "The Devil's Highway"
+description = "The Devil's Highway by Luis Alberto Urrea (2004). I'm sure everyone who read this book in 2004 thought these issues would be solved by 2025 because they were apparently untenable back then."
 date = 2025-01-25
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Urrea, Luis Alberto"]

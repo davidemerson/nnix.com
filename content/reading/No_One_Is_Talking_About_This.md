@@ -1,8 +1,7 @@
 +++
 title = "No One Is Talking About This"
+description = "No One Is Talking About This by Patricia Lockwood (2021). I like Lockwood's voice."
 date = 2025-01-06
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Lockwood, Patricia"]

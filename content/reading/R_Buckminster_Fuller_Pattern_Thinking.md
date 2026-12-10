@@ -1,8 +1,7 @@
 +++
 title = "R. Buckminster Fuller: Pattern-Thinking"
+description = "R. Buckminster Fuller: Pattern-Thinking by Daniel López-Pérez (2018). R. Buckminster Fuller wrote extensively on the need to recognize the interconnectedness of disciplines."
 date = 2024-11-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["López-Pérez, Daniel"]

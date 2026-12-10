@@ -1,8 +1,7 @@
 +++
 title = "The Miracle of Mindfulness: An Introduction to the Practice of Meditation"
+description = "The Miracle of Mindfulness: An Introduction to the Practice of Meditation by Thich Nhat Hanh (1975). A light book and a good overview of introductory practice."
 date = 2026-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Nhat Hanh, Thich"]

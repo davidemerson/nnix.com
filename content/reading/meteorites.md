@@ -1,8 +1,7 @@
 +++
 title = "Meteorites"
+description = "Meteorites by Alex Bevan (2002). The preface says, \"This book is written for people who are not scientists\" which is perfect for a book which came alongside a meteorite present that…"
 date = 2025-12-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Bevan, Alex"]

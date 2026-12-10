@@ -1,8 +1,7 @@
 +++
 title = "How to Make a Japanese House"
+description = "How to Make a Japanese House by Cathelijne Nuijsink (2012). A good book."
 date = 2023-09-13
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Nuijsink, Cathelijne"]

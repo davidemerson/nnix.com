@@ -33,7 +33,7 @@ The wood darkens over time. These pictures are from initial production and fitme
 
 # photos
 
-{{ <img id="/images/IMG_0052.png" alt="Base is compact, this is only partial disassembly" /> }}
+{{ <img id="/images/IMG_0052.jpg" alt="Base is compact, this is only partial disassembly" /> }}
 Base is compact, this is only partial disassembly
 
 
@@ -53,13 +53,13 @@ CNC machining the slab to flat
 Shelves made from poorer-grain Sapele
 
 
-{{ <img id="/images/IMG_0054.png" alt="Base assembled, ready for top" /> }}
+{{ <img id="/images/IMG_0054.jpg" alt="Base assembled, ready for top" /> }}
 Base assembled, ready for top
 
 
-{{ <img id="/images/IMG_0066.png" alt="Finished product" /> }}
+{{ <img id="/images/IMG_0066.jpg" alt="Finished product" /> }}
 Finished product
 
 
-{{ <img id="/images/IMG_0062.png" alt="Close-up of grain" /> }}
+{{ <img id="/images/IMG_0062.jpg" alt="Close-up of grain" /> }}
 Close-up of grain

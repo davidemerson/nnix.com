@@ -1,8 +1,7 @@
 +++
 title = "The Pragmatic Programmer: your journey to mastery, 20th Anniversary Edition"
+description = "The Pragmatic Programmer: your journey to mastery, 20th Anniversary Edition by Andrew Hunt and David Thomas (2019)."
 date = 2024-09-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Hunt, Andrew & Thomas, David"]

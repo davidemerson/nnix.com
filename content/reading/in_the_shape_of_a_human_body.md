@@ -1,8 +1,7 @@
 +++
 title = "In the Shape of a Human Body I am Visiting the Earth"
+description = "In the Shape of a Human Body I am Visiting the Earth (2017). Poetry compilation from McSweeney's, \"Poems from Far and Wide\"."
 date = 2026-02-23
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Various"]

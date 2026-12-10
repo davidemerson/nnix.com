@@ -1,8 +1,7 @@
 +++
 title = "Whitman: Poetry and Prose"
+description = "Whitman: Poetry and Prose by Walt Whitman (1982). On my reading list."
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Whitman, Walt"]

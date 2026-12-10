@@ -1,8 +1,7 @@
 +++
 title = "Entangled Life: How Fungi Make Our Worlds, Change Our Minds & Shape Our Futures"
+description = "Entangled Life: How Fungi Make Our Worlds, Change Our Minds & Shape Our Futures by Merlin Sheldrake (2020)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Sheldrake, Merlin"]

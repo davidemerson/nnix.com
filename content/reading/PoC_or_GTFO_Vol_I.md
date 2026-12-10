@@ -1,8 +1,7 @@
 +++
 title = "PoC or GTFO Vol. I"
+description = "PoC or GTFO Vol. I by Manul Laphroaig (2017)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Laphroaig, Manul"]

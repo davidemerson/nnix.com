@@ -1,8 +1,7 @@
 +++
 title = "Dawn And The Darkest Hour"
+description = "Dawn And The Darkest Hour by George Woodcock (1972). It’s less about Huxley than it is a literary review of his work."
 date = 2023-05-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Woodcock, George"]

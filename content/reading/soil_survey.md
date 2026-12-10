@@ -1,10 +1,9 @@
 +++
 # book title
 title = "Soil Survey of Casey County, Kentucky"
+description = "Soil Survey of Casey County, Kentucky by Harry S. Evans and James P. Fehr (1994). I'll sync notes on this to emerson.farm entry in projects."
 # last updated date
 date = 2024-11-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
 # read, queue, reading are allowed values here
   readstate = ["read"]

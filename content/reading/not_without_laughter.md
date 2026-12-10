@@ -1,8 +1,7 @@
 +++
 title = "Not Without Laughter"
+description = "Not Without Laughter by Langston Hughes (1930). On my reading list."
 date = 2026-02-23
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Hughes, Langston"]

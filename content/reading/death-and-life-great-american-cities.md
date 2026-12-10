@@ -1,8 +1,7 @@
 +++
 title = "The Death and Life of Great American Cities"
+description = "The Death and Life of Great American Cities by Jane Jacobs (1961). Jane Jacobs has a lot of hot takes."
 date = 2026-02-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Jacobs, Jane"]

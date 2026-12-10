@@ -1,8 +1,7 @@
 +++
 title = "Metals and How To Weld Them"
+description = "Metals and How To Weld Them by TB Jefferson and Gorham Woods (1954). As with \"Arc Welding Instructions\" this book is extremely useful and extremely clear."
 date = 2025-01-13
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Jefferson, TB & Woods, Gorham"]

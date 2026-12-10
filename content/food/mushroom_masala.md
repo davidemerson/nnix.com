@@ -27,7 +27,7 @@ description = "Recipe featuring 340g baby bella mushrooms (may be substituted fr
 * Wash mushrooms. chop into bite size pieces, fairly large (they cook down)
 * In a blender, blend cashews and 30mL (2T) water to make a smooth paste.
 * In the same blender or food processor jar, blend onion, garlic, and tomatoes into a puree.
-* Transfer puree to large iron pot.
+* Melt the butter in a large iron pot over medium heat. Add the puree and fry, stirring, until it darkens slightly and the raw onion smell is gone, about 5 minutes.
 * Add all spices to pot, mix well.
 * Add mushrooms to pot, mix well.
 * Bring to simmer, reduce to low temperature cover.

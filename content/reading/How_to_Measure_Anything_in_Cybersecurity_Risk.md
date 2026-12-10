@@ -1,8 +1,7 @@
 +++
 title = "How to Measure Anything in Cybersecurity Risk"
+description = "How to Measure Anything in Cybersecurity Risk by Douglas W. Hubbard and Richard Seiersen (2016). An excellent book on quantitative measurement and statistical methods."
 date = 2023-06-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Hubbard, Douglas W. & Seiersen, Richard"]

@@ -1,8 +1,7 @@
 +++
 title = "Procedure Handbook of Arc Welding"
+description = "Procedure Handbook of Arc Welding by James F. Foundation Lincoln (2003). On my reading list."
 date = 2024-12-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Lincoln, James F. Foundation"]

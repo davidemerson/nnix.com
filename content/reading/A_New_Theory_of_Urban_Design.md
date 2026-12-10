@@ -1,8 +1,7 @@
 +++
 title = "A New Theory of Urban Design"
+description = "A New Theory of Urban Design by Christopher Alexander (1987). This one is the lightweight of the series."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alexander, Christopher"]

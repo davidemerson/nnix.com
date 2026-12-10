@@ -1,8 +1,7 @@
 +++
 title = "The Engineering Executive's Primer: Impactful Technical Leadership"
+description = "The Engineering Executive's Primer: Impactful Technical Leadership by Will Larson (2021). Worth reading."
 date = 2024-09-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Larson, Will"]

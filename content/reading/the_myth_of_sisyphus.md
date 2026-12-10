@@ -1,8 +1,7 @@
 +++
 title = "The Myth of Sisyphus"
+description = "The Myth of Sisyphus by Albert Camus (1955). Living without appeal is the only honest and liberating stance."
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Camus, Albert"]

@@ -1,8 +1,7 @@
 +++
 title = "This Is How You Lose the Time War"
+description = "This Is How You Lose the Time War by Amal El-Mohtar (2019). On my reading list."
 date = 2026-06-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["El-Mohtar, Amal"]

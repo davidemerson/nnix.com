@@ -1,8 +1,7 @@
 +++
 title = "David Lewis"
+description = "David Lewis by Daniel Nolan (2005). On my reading list."
 date = 2025-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Nolan, Daniel"]

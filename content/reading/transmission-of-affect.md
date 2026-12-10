@@ -1,8 +1,7 @@
 +++
 title = "The Transmission of Affect"
+description = "The Transmission of Affect by Teresa Brennan (2004). The book is interdisciplinary, for sure: psychoanalysis, endocrinology, theology, classical philosophy, social theory."
 date = 2026-05-17
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Brennan, Teresa"]

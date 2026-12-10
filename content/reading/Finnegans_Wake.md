@@ -1,8 +1,7 @@
 +++
 title = "Finnegans Wake"
+description = "Finnegans Wake by James Joyce (1939). Wow."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Joyce, James"]

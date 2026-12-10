@@ -1,8 +1,7 @@
 +++
 title = "Spent: A Comic Novel"
+description = "Spent: A Comic Novel by Alison Bechdel (2025). On my reading list."
 date = 2025-06-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Bechdel, Alison"]

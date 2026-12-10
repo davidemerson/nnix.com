@@ -1,8 +1,7 @@
 +++
 title = "Introduction to Civil War"
+description = "Introduction to Civil War by Tiqqun (2010). Lots of pretty words, lots of cool ideas, and I'm not sure where any of this leads us."
 date = 2026-05-17
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Tiqqun"]

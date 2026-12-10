@@ -1,8 +1,7 @@
 +++
 title = "Small Houses"
+description = "Small Houses by Philip Jodidio (2025). Excellent mostly visual reference if you're thinking about building a small cabin or dwelling or office or whatnot."
 date = 2025-12-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Jodidio, Philip"]

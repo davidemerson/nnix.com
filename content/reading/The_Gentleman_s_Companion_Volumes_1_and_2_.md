@@ -1,8 +1,7 @@
 +++
 title = "The Gentleman's Companion (Volumes 1 and 2)"
+description = "The Gentleman's Companion (Volumes 1 and 2) by Charles H. Baker Jr. (1946)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Jr., Charles H. Baker"]

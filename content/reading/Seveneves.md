@@ -1,8 +1,7 @@
 +++
 title = "Seveneves"
+description = "Seveneves by Neal Stephenson (2015)."
 date = 2023-05-03
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Stephenson, Neal"]

@@ -1,8 +1,7 @@
 +++
 title = "The Art of UNIX Programming"
+description = "The Art of UNIX Programming by Eric S. Raymond (2003). On my reading list."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Raymond, Eric S."]

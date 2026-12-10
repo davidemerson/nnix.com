@@ -1,8 +1,7 @@
 +++
 title = "Fear and Loathing in Las Vegas"
+description = "Fear and Loathing in Las Vegas by Hunter S. Thompson (1971)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Thompson, Hunter S."]

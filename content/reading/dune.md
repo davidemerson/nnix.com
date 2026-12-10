@@ -1,8 +1,7 @@
 +++
 title = "Dune"
+description = "Dune by Frank Herbert (1965). A good book!"
 date = 2025-06-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Herbert, Frank"]

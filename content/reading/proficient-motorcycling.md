@@ -1,8 +1,7 @@
 +++
 title = "Proficient Motorcycling"
+description = "Proficient Motorcycling by David Hough (2008). Well illustrated, quick read, seems comprehensive."
 date = 2025-03-07
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Hough, David"]

@@ -1,8 +1,7 @@
 +++
 title = "A Pattern Language: Towns, Buildings, Construction"
+description = "A Pattern Language: Towns, Buildings, Construction by Christopher Alexander (1977). This is an excellent book, but it's primarily a reference for the series written around it."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alexander, Christopher"]

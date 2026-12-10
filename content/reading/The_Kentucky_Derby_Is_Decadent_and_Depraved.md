@@ -1,8 +1,7 @@
 +++
 title = "The Kentucky Derby Is Decadent and Depraved"
+description = "The Kentucky Derby Is Decadent and Depraved by Hunter S Thompson (1970). The following essay was originally published in Scanlan's Monthly, vol."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Thompson, Hunter S"]

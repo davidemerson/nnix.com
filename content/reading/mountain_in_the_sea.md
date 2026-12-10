@@ -1,8 +1,7 @@
 +++
 title = "Mountain in the Sea"
+description = "Mountain in the Sea by Ray Nayler (2023). This is a good story, well written, a light read for vacation without being superficial."
 date = 2026-03-30
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Nayler, Ray"]

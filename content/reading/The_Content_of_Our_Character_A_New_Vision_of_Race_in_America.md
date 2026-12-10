@@ -1,8 +1,7 @@
 +++
 title = "The Content of Our Character: A New Vision of Race in America"
+description = "The Content of Our Character: A New Vision of Race in America by Shelby Steele (1990)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Steele, Shelby"]

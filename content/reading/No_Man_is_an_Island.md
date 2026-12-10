@@ -1,8 +1,7 @@
 +++
 title = "No Man is an Island"
+description = "No Man is an Island by John Donne (1631). A neat collection of John Donne's work."
 date = 2025-11-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Donne, John"]

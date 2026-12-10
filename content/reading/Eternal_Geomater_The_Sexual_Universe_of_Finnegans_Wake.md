@@ -1,8 +1,7 @@
 +++
 title = "Eternal Geomater: The Sexual Universe of Finnegans Wake"
+description = "Eternal Geomater: The Sexual Universe of Finnegans Wake by Margaret C Solomon (1969). On my reading list."
 date = 2025-04-25
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Solomon, Margaret C"]

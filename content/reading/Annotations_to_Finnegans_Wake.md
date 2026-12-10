@@ -1,8 +1,7 @@
 +++
 title = "Annotations to Finnegans Wake"
+description = "Annotations to Finnegans Wake by Roland McHugh (1980). On my reading list."
 date = 2025-04-25
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["McHugh, Roland"]

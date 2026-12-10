@@ -1,8 +1,7 @@
 +++
 title = "Pataphysical Essays"
+description = "Pataphysical Essays by Rene Daumal (1990). On my reading list."
 date = 2023-06-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Daumal, Rene"]

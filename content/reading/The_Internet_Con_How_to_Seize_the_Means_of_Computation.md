@@ -1,8 +1,7 @@
 +++
 title = "The Internet Con: How to Seize the Means of Computation"
+description = "The Internet Con: How to Seize the Means of Computation by Cory Doctorow (2023). The first half of this book is more focused than the second half, but the author very clearly did his research, and offers some interesting policy…"
 date = 2023-11-29
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Doctorow, Cory"]

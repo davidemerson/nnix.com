@@ -1,8 +1,7 @@
 +++
 title = "Notes from Underground"
+description = "Notes from Underground by Fyodor Dostoevsky (1864). This one's quick, let's do it."
 date = 2025-10-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Dostoevsky, Fyodor"]

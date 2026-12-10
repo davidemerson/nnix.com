@@ -1,8 +1,7 @@
 +++
 title = "Learning in Depth: A Simple Innovation That Can Transform Schooling"
+description = "Learning in Depth: A Simple Innovation That Can Transform Schooling by Kieran Egan (2010). Honestly, a fine idea, but explainable in an article, not a whole book."
 date = 2023-09-03
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Egan, Kieran"]

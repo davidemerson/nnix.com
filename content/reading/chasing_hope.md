@@ -1,8 +1,7 @@
 +++
 title = "Chasing Hope: A Reporter's Life"
+description = "Chasing Hope: A Reporter's Life by Nicholas D Kristof (2024). On my reading list."
 date = 2025-06-16
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Kristof, Nicholas D"]

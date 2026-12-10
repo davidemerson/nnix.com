@@ -1,8 +1,7 @@
 +++
 title = "Jorge Luis Borges"
+description = "Jorge Luis Borges by Jason Wilson (2011). Currently reading."
 date = 2025-08-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Wilson, Jason"]

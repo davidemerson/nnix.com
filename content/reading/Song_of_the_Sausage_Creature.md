@@ -1,8 +1,7 @@
 +++
 title = "Song of the Sausage Creature"
+description = "Song of the Sausage Creature by Hunter S Thompson (1995). Hunter S. Thompson published this article originally in Cycle World, March 1995."
 date = 2025-06-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Thompson, Hunter S"]

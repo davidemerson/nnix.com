@@ -1,8 +1,7 @@
 +++
 title = "The Timeless Way of Building"
+description = "The Timeless Way of Building by Christopher Alexander (1979)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alexander, Christopher"]

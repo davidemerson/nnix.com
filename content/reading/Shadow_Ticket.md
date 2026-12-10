@@ -1,8 +1,7 @@
 +++
 title = "Shadow Ticket"
+description = "Shadow Ticket by Thomas Pynchon (2025). Shadow Ticket is the latest from Thomas Pynchon, I had to read this book."
 date = 2026-11-10
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Pynchon, Thomas"]

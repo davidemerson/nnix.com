@@ -1,8 +1,7 @@
 +++
 title = "The Foundations of Arithmetic: A Logico-Mathematical Enquiry into the Concept of Number"
+description = "The Foundations of Arithmetic: A Logico-Mathematical Enquiry into the Concept of Number by Gottlob Frege (1884)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Frege, Gottlob"]

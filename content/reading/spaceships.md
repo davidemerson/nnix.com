@@ -1,8 +1,7 @@
 +++
 title = "Spaceships"
+description = "Spaceships by Tom Sachs (2023). An art book full of art-spaceship models."
 date = 2025-05-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Sachs, Tom"]

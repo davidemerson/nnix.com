@@ -1,8 +1,7 @@
 +++
 title = "Fleabag: The Scriptures"
+description = "Fleabag: The Scriptures by Phoebe Waller-Bridge (2019). On my reading list."
 date = 2026-04-13
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Waller-Bridge, Phoebe"]

@@ -1,8 +1,7 @@
 +++
 title = "How We'd Talk if the English Had Won in 1066"
+description = "How We'd Talk if the English Had Won in 1066 by David Cowley (2020). Cool book."
 date = 2025-05-08
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Cowley, David"]

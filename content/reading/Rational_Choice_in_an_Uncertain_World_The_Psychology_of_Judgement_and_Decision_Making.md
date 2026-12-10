@@ -1,8 +1,7 @@
 +++
 title = "Rational Choice in an Uncertain World: The Psychology of Judgement and Decision Making"
+description = "Rational Choice in an Uncertain World: The Psychology of Judgement and Decision Making by Robyn M. Dawes and Reid Hastie (2001)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Dawes, Robyn M. & Hastie, Reid"]

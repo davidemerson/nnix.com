@@ -1,8 +1,7 @@
 +++
 title = "To Hold Up the Sky"
+description = "To Hold Up the Sky by Cixin Liu (2020). Short stories by the author of The Three Body Problem series."
 date = 2025-01-06
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Liu, Cixin"]

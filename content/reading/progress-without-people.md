@@ -1,8 +1,7 @@
 +++
 title = "Progress Without People: In Defense of Luddism"
+description = "Progress Without People: In Defense of Luddism by David E Noble (1993). The Luddites were misunderstood, and did not hate technology so much as object to the removal of craft from the work of weaving, and the…"
 date = 2026-12-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Noble, David E"]

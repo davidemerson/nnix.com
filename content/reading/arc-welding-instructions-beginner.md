@@ -1,8 +1,7 @@
 +++
 title = "Arc Welding Instructions for the Beginner"
+description = "Arc Welding Instructions for the Beginner by H.A. Sosnin (1964). This is a clearly written, easily understood book which contains practical advice and exercises for producing basic welds using SMAW (stick) methods."
 date = 2024-12-16
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Sosnin, H.A."]

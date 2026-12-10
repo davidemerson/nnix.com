@@ -1,8 +1,7 @@
 +++
 title = "Indistractable"
+description = "Indistractable by Nir Eyal (2019). Worth reading, good quote:"
 date = 2019-01-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Eyal, Nir"]

@@ -1,8 +1,7 @@
 +++
 title = "Cryopolitics: Frozen Life in a Melting World"
+description = "Cryopolitics: Frozen Life in a Melting World by Joanna Radin (2017). Sick book!"
 date = 2026-02-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Radin, Joanna"]

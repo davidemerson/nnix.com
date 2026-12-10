@@ -1,8 +1,7 @@
 +++
 title = "McSweeney's Advent Box 2024"
+description = "McSweeney's Advent Box 2024 (2024). This is a collection of stories from the McSweeney's Internet Tendency."
 date = 2024-12-24
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Various"]

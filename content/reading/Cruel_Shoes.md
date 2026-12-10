@@ -1,8 +1,7 @@
 +++
 title = "Cruel Shoes"
+description = "Cruel Shoes by Steve Martin (1977)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Martin, Steve"]

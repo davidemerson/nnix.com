@@ -1,8 +1,7 @@
 +++
 title = "An Introduction to American Literature"
+description = "An Introduction to American Literature by Jorge Luis Borges (1967). Light reading."
 date = 2023-11-30
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Borges, Jorge Luis"]

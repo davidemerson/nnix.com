@@ -1,8 +1,7 @@
 +++
 title = "The I Ching or Book of Changes"
+description = "The I Ching or Book of Changes by Cary Baynes (1967). It's fine, but there are more comprehensible resources out there for this sort of thing."
 date = 2026-01-15
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Baynes, Cary"]

@@ -1,8 +1,7 @@
 +++
 title = "Knots"
+description = "Knots by R.D Liang (1970). Impasses and tangles in human relationships, poeticized."
 date = 2025-08-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Liang, R.D"]

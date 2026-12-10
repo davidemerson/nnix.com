@@ -1,8 +1,7 @@
 +++
 title = "What If?: Serious Scientific Answers to Absurd Hypothetical Questions"
+description = "What If?: Serious Scientific Answers to Absurd Hypothetical Questions by Randall Munroe (2014)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Munroe, Randall"]

@@ -1,8 +1,7 @@
 +++
 title = "The Complete Cosmicomics"
+description = "The Complete Cosmicomics by Italo Calvino (1968). Very highly recommended."
 date = 2024-08-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Calvino, Italo"]

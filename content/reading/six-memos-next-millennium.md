@@ -1,9 +1,8 @@
 +++
 title = "Six Memos for the Next Millennium"
+description = "Six Memos for the Next Millennium by Italo Calvino (1988). Picnic read, and yet a 5/5."
 date = 2026-09-02
 aliases = ["/reading/six-memos-next-milennium/"]
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Calvino, Italo"]

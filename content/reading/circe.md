@@ -1,8 +1,7 @@
 +++
 title = "Circe"
+description = "Circe by Madeline Miller (2018). Do I have trouble with novels in the first person?"
 date = 2025-10-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Miller, Madeline"]

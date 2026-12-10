@@ -21,13 +21,13 @@ description = "Recipe featuring 946ml chicken stock or broth"
 * 10mL tamari
 
 ## Procedure
-* Saute mushrooms in butter + olive oil (all of it) to reduce water bulk and brown, perhaps 8-10min. Almost all free water in the pan should be gone before proceeding.
-* Stir in onions and garlic, continue saute to soften onion, 4min.
-* Stir in rice, continue saute to toast and coat in oil, 4min.
+* Sauté mushrooms in butter + olive oil (all of it) to reduce water bulk and brown, perhaps 8-10min. Almost all free water in the pan should be gone before proceeding.
+* Stir in onions and garlic, continue sauté to soften onion, 4min.
+* Stir in rice, continue sauté to toast and coat in oil, 4min.
 * Add tamari, stir.
 * Add wine, continue to cook to burn off excess alcohol, perhaps 4min.
 * Add chicken broth/stock, stir.
 * Pressure cook on low for five minutes.
 * Allow pressure release naturally for 10 minutes after cooking is complete.
-* Adjust water content as needed: add hot water if too thick, reduce on saute mode if too thin.
+* Adjust water content as needed: add hot water if too thick, reduce on sauté mode if too thin.
 * Adjust salt & pepper content to taste.

@@ -1,8 +1,7 @@
 +++
 title = "Project Hail Mary"
+description = "Project Hail Mary by Andy Weir (2021). A very good, fast read."
 date = 2023-11-08
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Weir, Andy"]

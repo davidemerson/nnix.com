@@ -1,5 +1,5 @@
 +++
-title = "Bearnaise Hollandaise"
+title = "Béarnaise & Hollandaise"
 slug = "bearnaise-hollandaise"
 date = 2025-06-26
 description = "Recipe featuring 5 egg yolks"
@@ -7,9 +7,9 @@ description = "Recipe featuring 5 egg yolks"
   foodcategory = ["main"]
 +++
 
-# Sauces Bearnaise & Hollandaise
+# Sauces Béarnaise & Hollandaise
 
-## Bearnaise
+## Béarnaise
 
 ### Ingredients
 * 5 egg yolks, not the low cholesterol kind

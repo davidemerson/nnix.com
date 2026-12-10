@@ -1,8 +1,7 @@
 +++
 title = "Sidetripping"
+description = "Sidetripping by Charles Gatewood (1975). Charles Gatewood sets his photography to the words of William S. Burroughs."
 date = 2025-03-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Gatewood, Charles"]

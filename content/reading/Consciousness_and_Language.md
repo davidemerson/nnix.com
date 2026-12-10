@@ -1,8 +1,7 @@
 +++
 title = "Consciousness and Language"
+description = "Consciousness and Language by John R. Searle (2002). On my reading list."
 date = 2023-08-10
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Searle, John R."]

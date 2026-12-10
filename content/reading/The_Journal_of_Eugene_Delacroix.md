@@ -1,8 +1,7 @@
 +++
 title = "The Journal of Eugene Delacroix"
+description = "The Journal of Eugene Delacroix by Eugene Delacroix (1853). On my reading list."
 date = 2025-01-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Delacroix, Eugene"]

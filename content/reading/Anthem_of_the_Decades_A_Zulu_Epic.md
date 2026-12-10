@@ -1,8 +1,7 @@
 +++
 title = "Anthem of the Decades: A Zulu Epic"
+description = "Anthem of the Decades: A Zulu Epic by Mazisi Kunene (1981)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Kunene, Mazisi"]

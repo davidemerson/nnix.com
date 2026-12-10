@@ -1,8 +1,7 @@
 +++
 title = "Portraits: John Berger on Artists"
+description = "Portraits: John Berger on Artists by John Berger (2015). Fantastic book."
 date = 2026-05-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Berger, John"]

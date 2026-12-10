@@ -1,8 +1,7 @@
 +++
 title = "Montessori: The Science Behind the Genius"
+description = "Montessori: The Science Behind the Genius by Angeline Stoll Lillard (2017). Frames!"
 date = 2026-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Lillard, Angeline Stoll"]

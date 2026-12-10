@@ -1,8 +1,7 @@
 +++
 title = "The Matter With Things: Our Brains, Our Delusions, and the Unmaking of the World"
+description = "The Matter With Things: Our Brains, Our Delusions, and the Unmaking of the World by Iain McGilchrist (2021). Too long."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["McGilchrist, Iain"]

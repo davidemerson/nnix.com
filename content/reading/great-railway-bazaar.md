@@ -1,8 +1,7 @@
 +++
 title = "The Great Railway Bazaar"
+description = "The Great Railway Bazaar by Paul Theroux (1975). Sweet book."
 date = 2024-12-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Theroux, Paul"]

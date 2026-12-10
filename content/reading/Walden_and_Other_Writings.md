@@ -1,8 +1,7 @@
 +++
 title = "Walden and Other Writings"
+description = "Walden and Other Writings by Henry David Thoreau (1854)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Thoreau, Henry David"]

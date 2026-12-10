@@ -1,8 +1,7 @@
 +++
 title = "Asimov on Astronomy"
+description = "Asimov on Astronomy by Isaac Asimov (1974)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Asimov, Isaac"]

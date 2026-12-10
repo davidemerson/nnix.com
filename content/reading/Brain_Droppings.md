@@ -1,8 +1,7 @@
 +++
 title = "Brain Droppings"
+description = "Brain Droppings by George Carlin (1997)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Carlin, George"]

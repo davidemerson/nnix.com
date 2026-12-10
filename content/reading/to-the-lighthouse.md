@@ -1,8 +1,7 @@
 +++
 title = "To The Lighthouse"
+description = "To The Lighthouse by Virginia Woolf (1927). The first half of this book almost made it a DNF for me, and the second half (Time Passes and beyond) pulled it right out of a nosedive and into…"
 date = 2025-09-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Woolf, Virginia"]

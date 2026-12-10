@@ -1,8 +1,7 @@
 +++
 title = "The Complete Poems and Plays of T.S. Eliot"
+description = "The Complete Poems and Plays of T.S. Eliot by T.S. Eliot (1952)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Eliot, T.S."]

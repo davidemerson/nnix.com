@@ -1,8 +1,7 @@
 +++
 title = "NORA: A Love Story of Nora Barnacle and James Joyce"
+description = "NORA: A Love Story of Nora Barnacle and James Joyce by Nuala O'Connor (2021). The relationship between Nora and James should have made for a great book."
 date = 2024-06-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["O'Connor, Nuala"]

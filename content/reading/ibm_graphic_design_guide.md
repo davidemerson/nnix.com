@@ -1,8 +1,7 @@
 +++
 title = "IBM - Graphic Design Guide From 1969 To 1987"
+description = "IBM - Graphic Design Guide From 1969 To 1987 by Steven Heller (2018). Paul Rand's design guide for the IBM brand."
 date = 2026-11-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Heller, Steven"]

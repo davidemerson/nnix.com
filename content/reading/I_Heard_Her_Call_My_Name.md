@@ -1,8 +1,7 @@
 +++
 title = "I Heard Her Call My Name"
+description = "I Heard Her Call My Name by Lucy Sante (2024). On my reading list."
 date = 2025-01-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Sante, Lucy"]

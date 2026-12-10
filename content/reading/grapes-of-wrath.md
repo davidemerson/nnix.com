@@ -1,8 +1,7 @@
 +++
 title = "The Grapes of Wrath"
+description = "The Grapes of Wrath by John Steinbeck (1939). On my reading list."
 date = 2025-07-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Steinbeck, John"]

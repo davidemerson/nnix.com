@@ -1,8 +1,7 @@
 +++
 title = "Lost in Math: How Beauty Leads Physics Astray"
+description = "Lost in Math: How Beauty Leads Physics Astray by Sabine Hossenfelder (2018). On my reading list."
 date = 2023-06-12
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Hossenfelder, Sabine"]

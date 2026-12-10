@@ -1,8 +1,7 @@
 +++
 title = "The Muqaddimah: An Introduction to History"
+description = "The Muqaddimah: An Introduction to History by Ibn Khaldun (1377). On my reading list."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Khaldun, Ibn"]

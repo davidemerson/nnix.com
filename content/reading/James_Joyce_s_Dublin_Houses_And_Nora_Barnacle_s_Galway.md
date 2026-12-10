@@ -1,8 +1,7 @@
 +++
 title = "James Joyce's Dublin Houses: And Nora Barnacle's Galway"
+description = "James Joyce's Dublin Houses: And Nora Barnacle's Galway by Vivien Igoe (2020). An excellent book!"
 date = 2023-09-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Igoe, Vivien"]

@@ -1,8 +1,7 @@
 +++
 title = "All About Love"
+description = "All About Love by bell hooks (1999). what's for sure is bell hooks and I share a love for lowercase by default"
 date = 2024-01-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["hooks, bell"]

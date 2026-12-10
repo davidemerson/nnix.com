@@ -1,11 +1,10 @@
 +++
 title = "The Cynic Philosophers: From Diogenes to Julian"
+description = "The Cynic Philosophers: From Diogenes to Julian (2012). On my reading list."
 date = 2023-05-03
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
-  authorname = ["Various & Various"]
+  authorname = ["Various"]
   pubyear = ["2012"]
 +++
 

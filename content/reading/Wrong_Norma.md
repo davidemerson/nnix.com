@@ -1,8 +1,7 @@
 +++
 title = "Wrong Norma"
+description = "Wrong Norma by Anne Carson (2024). So much fun."
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Carson, Anne"]

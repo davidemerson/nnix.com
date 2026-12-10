@@ -1,8 +1,7 @@
 +++
 title = "Marsha: The Joy and Defiance of Marsha P. Johnson"
+description = "Marsha: The Joy and Defiance of Marsha P. Johnson by Tourmaline (2025). Niche history, maybe, but I had to read it."
 date = 2025-08-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Tourmaline"]

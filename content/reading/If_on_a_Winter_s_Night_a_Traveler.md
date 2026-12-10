@@ -1,8 +1,7 @@
 +++
 title = "If on a Winter's Night a Traveler"
+description = "If on a Winter's Night a Traveler by Italo Calvino (1979)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Calvino, Italo"]

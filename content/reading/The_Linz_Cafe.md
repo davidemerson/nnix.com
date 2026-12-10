@@ -1,8 +1,7 @@
 +++
 title = "The Linz Cafe"
+description = "The Linz Cafe by Christopher Alexander (1981). The best book of the series to provide practical context for the theory Alexander et al espouse."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alexander, Christopher"]

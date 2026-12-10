@@ -1,8 +1,7 @@
 +++
 title = "The Poetics of Space"
+description = "The Poetics of Space by Gaston Bachelard (1958). I heard about this book first in September 2024, read it in October 2024, and I don't know how it took me that long to do either."
 date = 2024-12-03
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Bachelard, Gaston"]

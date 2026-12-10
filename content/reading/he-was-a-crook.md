@@ -1,8 +1,7 @@
 +++
 title = "He Was a Crook"
+description = "He Was a Crook by Hunter S Thompson (1994). Thompson's obituary for Richard Nixon, published in Rolling Stone on June 16, 1994."
 date = 2026-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Thompson, Hunter S"]

@@ -1,8 +1,7 @@
 +++
 title = "Algorithms to Live by: The Computer Science of Human Decisions"
+description = "Algorithms to Live by: The Computer Science of Human Decisions by Tom Griffiths and Brian Christian (2016). On my reading list."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Griffiths, Tom & Christian, Brian"]

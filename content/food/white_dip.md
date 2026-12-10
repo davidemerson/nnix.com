@@ -27,16 +27,16 @@ description = "Recipe featuring 450g large curd cottage cheese"
 ## Ingredients
 * 454g "smooth and creamy" cottage cheese (1 pint)
 * 454g "small curd" cottage cheese (1 pint)
-* 227g brick of jalapeno jack cheese (8oz)
+* 227g brick of jalapeño jack cheese (8oz)
 * 1 bunch scallions
 * 1.5g salt (0.25 tsp)
 * 4 garlic cloves
-* 0.5 jalapeno (fresh)
+* 0.5 jalapeño (fresh)
 * black pepper to taste
 
 ## Procedure
 * Finely shred the pepperjack cheese.
 * Medium-chop the green scallion, finely chop the white scallion.
 * Crush (with a press) the garlic, or mince finely.
-* Finely mince the jalapeno, seeds and all.
+* Finely mince the jalapeño, seeds and all.
 * Mix everything together, best after overnight in the refrigerator.

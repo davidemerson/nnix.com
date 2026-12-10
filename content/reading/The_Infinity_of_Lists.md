@@ -1,8 +1,7 @@
 +++
 title = "The Infinity of Lists"
+description = "The Infinity of Lists by Umberto Eco (2009). Maybe the best combination of visual art and literary commentary I've read."
 date = 2021-03-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Eco, Umberto"]

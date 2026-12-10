@@ -1,8 +1,7 @@
 +++
 title = "Intermezzo"
+description = "Intermezzo by Sally Rooney (2024). On my reading list."
 date = 2025-01-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Rooney, Sally"]

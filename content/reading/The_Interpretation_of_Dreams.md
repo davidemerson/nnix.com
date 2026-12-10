@@ -1,8 +1,7 @@
 +++
 title = "The Interpretation of Dreams"
+description = "The Interpretation of Dreams by Sigmund Freud (1899). A better book than I expected."
 date = 2024-01-30
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Freud, Sigmund"]

@@ -1,8 +1,7 @@
 +++
 title = "Make It Stick: The Science of Successful Learning"
+description = "Make It Stick: The Science of Successful Learning by Peter C. Brown (2014). On my reading list."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Brown, Peter C."]

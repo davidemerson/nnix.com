@@ -1,8 +1,7 @@
 +++
 title = "Devotions"
+description = "Devotions by Mary Oliver (2017). Mary Oliver might be easy to read, and she might be popular, but this does not make her unaccomplished."
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Oliver, Mary"]

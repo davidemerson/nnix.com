@@ -1,8 +1,7 @@
 +++
 title = "Operating Manual for Spaceship Earth"
+description = "Operating Manual for Spaceship Earth by R. Buckminster Fuller (1969)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Fuller, R. Buckminster"]

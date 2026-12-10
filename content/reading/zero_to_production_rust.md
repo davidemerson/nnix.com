@@ -1,8 +1,7 @@
 +++
 title = "Zero to Production in Rust"
+description = "Zero to Production in Rust by Luca Palmieri (2022). I picked this up as part of my work on cherubgyre."
 date = 2025-01-13
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Palmieri, Luca"]

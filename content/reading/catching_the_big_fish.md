@@ -1,8 +1,7 @@
 +++
 title = "Catching the Big Fish"
+description = "Catching the Big Fish by David Lynch (2007). A book on meditation and reflections upon meditation by David Lynch, proponent of Transcendental Meditation and all around cool person, from the…"
 date = 2025-12-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Lynch, David"]

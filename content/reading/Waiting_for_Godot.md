@@ -1,8 +1,7 @@
 +++
 title = "Waiting for Godot"
+description = "Waiting for Godot by Samuel Beckett (1952). This play and The Fantasticks are my favorites, and they share a minimalism that speaks to anyone fatigued by excessive production values getting in…"
 date = 2025-09-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Beckett, Samuel"]

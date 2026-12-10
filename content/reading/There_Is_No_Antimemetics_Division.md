@@ -1,8 +1,7 @@
 +++
 title = "There Is No Antimemetics Division"
+description = "There Is No Antimemetics Division by qntm (2020)."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["qntm"]

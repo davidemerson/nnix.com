@@ -1,8 +1,7 @@
 +++
 title = "How to Change Your Mind"
+description = "How to Change Your Mind by Michael Pollan (2018). A relatively fast read given the page count, and I always like Michael Pollan's style."
 date = 2026-03-18
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Pollan, Michael"]

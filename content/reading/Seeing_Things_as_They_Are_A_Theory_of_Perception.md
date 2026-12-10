@@ -1,8 +1,7 @@
 +++
 title = "Seeing Things as They Are: A Theory of Perception"
+description = "Seeing Things as They Are: A Theory of Perception by John R. Searle (2015). As always, Searle doesn’t waste words."
 date = 2024-09-03
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Searle, John R."]

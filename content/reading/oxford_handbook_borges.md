@@ -1,8 +1,7 @@
 +++
 title = "The Oxford Handbook of Jorge Luis Borges"
+description = "The Oxford Handbook of Jorge Luis Borges by Nora Benedict and Daniel Balderston (2024). A giant book of Borges scholarship, analysis, and works."
 date = 2025-06-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Benedict, Nora & Balderston, Daniel"]

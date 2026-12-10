@@ -1,8 +1,7 @@
 +++
 title = "The Horde: How the Mongols Changed the World"
+description = "The Horde: How the Mongols Changed the World by Marie Favereau (2021). I read this in a house I rented in Montauk for a week."
 date = 2023-05-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Favereau, Marie"]

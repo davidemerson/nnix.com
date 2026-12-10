@@ -1,8 +1,7 @@
 +++
 title = "A Universal History of Infamy"
+description = "A Universal History of Infamy by Jorge Luis Borges (1935). It's hard not to love Borges."
 date = 2023-06-24
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Borges, Jorge Luis"]

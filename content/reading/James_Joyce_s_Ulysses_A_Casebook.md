@@ -1,8 +1,7 @@
 +++
 title = "James Joyce's Ulysses: A Casebook"
+description = "James Joyce's Ulysses: A Casebook by Derek Attridge (2004). Good collection of scholarship on Ulysses."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Attridge, Derek"]

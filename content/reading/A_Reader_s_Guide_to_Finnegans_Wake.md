@@ -1,8 +1,7 @@
 +++
 title = "A Reader's Guide to Finnegans Wake"
+description = "A Reader's Guide to Finnegans Wake by William Tindall (1969). You won’t make it through Finnegans Wake without this."
 date = 2023-06-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Tindall, William"]

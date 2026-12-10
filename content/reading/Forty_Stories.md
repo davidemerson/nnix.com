@@ -1,8 +1,7 @@
 +++
 title = "Forty Stories"
+description = "Forty Stories by Anton Chekhov (1894). Clean stories, good stories, but they don't age as well as short stories written just a few years later."
 date = 2025-01-21
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Chekhov, Anton"]

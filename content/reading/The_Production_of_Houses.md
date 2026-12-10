@@ -1,8 +1,7 @@
 +++
 title = "The Production of Houses"
+description = "The Production of Houses by Christopher Alexander (1985). This is the story of a project executed in Baja Mexico."
 date = 2023-05-02
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alexander, Christopher"]

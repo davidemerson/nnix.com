@@ -1,8 +1,7 @@
 +++
 title = "Rules for Radicals: A Pragmatic Primer for Realistic Radicals"
+description = "Rules for Radicals: A Pragmatic Primer for Realistic Radicals by Saul D. Alinsky (1971). There's nothing new under the sun."
 date = 2025-03-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Alinsky, Saul D."]

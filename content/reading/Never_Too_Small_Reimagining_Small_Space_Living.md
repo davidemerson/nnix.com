@@ -1,8 +1,7 @@
 +++
 title = "Never Too Small: Reimagining Small Space Living"
+description = "Never Too Small: Reimagining Small Space Living by Joel Beath and Elizabeth Price (2021). A light, fast read."
 date = 2024-01-22
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Beath, Joel & Price, Elizabeth"]

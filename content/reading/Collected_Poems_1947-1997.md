@@ -1,8 +1,7 @@
 +++
 title = "Collected Poems 1947-1997"
+description = "Collected Poems 1947-1997 by Allen Ginsberg (2006). It's hard to beat Ginsberg for modern poetry."
 date = 2025-04-25
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Ginsberg, Allen"]

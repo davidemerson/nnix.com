@@ -1,8 +1,7 @@
 +++
 title = "Unit X"
+description = "Unit X by Raj M. Shah (2024). This book was published in 2024 and it's almost irrelevant today, in early 2025."
 date = 2025-02-17
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Shah, Raj M."]

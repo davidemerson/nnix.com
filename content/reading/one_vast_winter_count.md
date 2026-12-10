@@ -1,8 +1,7 @@
 +++
 title = "One Vast Winter Count"
+description = "One Vast Winter Count by Colin Calloway (2003). On my reading list."
 date = 2024-12-30
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Calloway, Colin"]

@@ -1,8 +1,7 @@
 +++
 title = "Tribe"
+description = "Tribe by Sebastian Junger (2016). I cannot figure out who recommended this book to me, but I know it was a recommendation."
 date = 2026-12-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Junger, Sebastian"]

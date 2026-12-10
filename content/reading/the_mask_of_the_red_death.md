@@ -1,8 +1,7 @@
 +++
 title = "The Mask of the Red Death"
+description = "The Mask of the Red Death by Edgar Allen Poe (1842). Very good, very tight short story."
 date = 2024-12-11
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Poe, Edgar Allen"]

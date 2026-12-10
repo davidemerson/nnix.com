@@ -1,8 +1,7 @@
 +++
 title = "Conversations with Adam and Natasha"
+description = "Conversations with Adam and Natasha by R.D. Laing (1977). On my reading list."
 date = 2026-04-13
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Laing, R.D."]

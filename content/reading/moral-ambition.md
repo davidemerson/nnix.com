@@ -1,8 +1,7 @@
 +++
 title = "Moral Ambition"
+description = "Moral Ambition by Rutger Bregman (2025). Mixed feelings on this one."
 date = 2025-07-01
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Bregman, Rutger"]

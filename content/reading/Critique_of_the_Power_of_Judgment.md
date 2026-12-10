@@ -1,8 +1,7 @@
 +++
 title = "Critique of the Power of Judgment"
+description = "Critique of the Power of Judgment by Immanuel Kant (1790). To be fair, I was pointed at the above, but I agree it's the poignant bit."
 date = 2025-08-20
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Kant, Immanuel"]

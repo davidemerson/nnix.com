@@ -1,8 +1,7 @@
 +++
-title = "Albert Camus: A Biography: A Biography"
+title = "Albert Camus: A Biography"
+description = "Albert Camus: A Biography by Herbert R. Lottman (1979). My gosh, this is a long book."
 date = 2023-09-04
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Lottman, Herbert R."]

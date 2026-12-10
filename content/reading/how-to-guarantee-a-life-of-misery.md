@@ -1,8 +1,7 @@
 +++
 title = "How to Guarantee a Life of Misery"
+description = "How to Guarantee a Life of Misery by Charlie Munger (1986). Charlie Munger's commencement address to the Harvard School, Los Angeles, June 13, 1986."
 date = 2026-08-19
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Munger, Charlie"]

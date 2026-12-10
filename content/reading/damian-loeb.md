@@ -1,8 +1,7 @@
 +++
 title = "Damian Loeb"
+description = "Damian Loeb by Damian Loeb (2017). My god, it's full of stars."
 date = 2025-07-08
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Loeb, Damian"]

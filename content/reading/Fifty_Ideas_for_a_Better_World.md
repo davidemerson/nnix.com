@@ -1,11 +1,10 @@
 +++
 title = "Fifty Ideas for a Better World"
+description = "Fifty Ideas for a Better World by Monocle Editorial Team (2023). On my reading list."
 date = 2025-01-09
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
-  authorname = ["Monocle; Various"]
+  authorname = ["Team, Monocle Editorial"]
   pubyear = ["2023"]
   recommender = ["Carrie N."]
 +++

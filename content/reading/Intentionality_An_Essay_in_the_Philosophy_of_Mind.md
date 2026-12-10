@@ -1,8 +1,7 @@
 +++
 title = "Intentionality: An Essay in the Philosophy of Mind"
+description = "Intentionality: An Essay in the Philosophy of Mind by John R. Searle (1983). On my reading list."
 date = 2024-01-30
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["queue"]
   authorname = ["Searle, John R."]

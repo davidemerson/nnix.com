@@ -1,8 +1,7 @@
 +++
 title = "Nonviolent Communication"
+description = "Nonviolent Communication by Marshall Rosenberg (2015). Helpful and practical, particularly for deescalation and for discussions which have already gone contentious."
 date = 2026-07-27
-# if you don't use a taxonomy, delete it
-# empty fields not allowed
 [taxonomies]
   readstate = ["read"]
   authorname = ["Rosenberg, Marshall"]
