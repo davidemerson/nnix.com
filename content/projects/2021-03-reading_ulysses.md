@@ -1,5 +1,5 @@
 +++
-title = "Ulysses"
+title = "Reading Ulysses"
 slug = "ulysses"
 date = 2024-10-26
 description = "resources for reading the book."
@@ -81,8 +81,8 @@ In my opinion, if you want beautiful "standard" English, read Nabokov's Lolita. 
 # accessory books & articles
 * [Ulysses Annotated, the best single annotated companion for the Ulysses reader.](https://www.amazon.com/Ulysses-Annotated-Notes-James-Joyces/dp/0520253973)
 * [Gilbert's Ulysses (a study), less well organized than Ulysses Annotated, but still valuable insight.](https://www.amazon.com/James-Joyces-Ulysses-Stuart-Gilbert/dp/0394700139) 
-* [The Odyssey](/pdf/odyssey.pdf)
-* [Ulysses, Order, and Myth (T.S. Eliot)](/pdf/ulysses_order_myth.pdf)
+* [The Odyssey](/pdfs/odyssey.pdf)
+* [Ulysses, Order, and Myth (T.S. Eliot)](/pdfs/ulysses_order_myth.pdf)
 * ["La ci darem la mano" in Ulysses](http://m.joyceproject.com/notes/040025lacidarem.html) 
 
 # other resources

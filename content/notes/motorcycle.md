@@ -2,7 +2,7 @@
 title = "motorcycle maintenance"
 slug = "motorcycle"
 date = 2025-03-25
-description = "a haynes manual for me"
+description = "a haynes manual for me: the motorcycle"
 [extra]
   toc = true
 +++

@@ -62,7 +62,7 @@ This is a repository of design notes for an application I'm building, slowly and
 
 cherubgyre is an anonymous community defense social network. This app allows individuals to disclose details of their location and state of duress while remaining anonymous.
 
-{{ <img id="/images/IMG_2055.jpeg" alt="A Gyre of Cherubim etc." /> }}
+{{ <img id="/images/IMG_2055.jpeg" webp={false} alt="A Gyre of Cherubim etc." /> }}
 a gyre of cherub(im) and friends. Detail from the [original Doré](/images/empyrean.jpeg)
 
 # audience

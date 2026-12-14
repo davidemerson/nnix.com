@@ -39,6 +39,10 @@ jobs:
       - name: Build Zola Site
         run: zola build
 
+      # Stops the deploy if any page links to a file on nnix.com that isn't in the build.
+      - name: Check internal links
+        run: python3 scripts/check-links.py public https://nnix.com
+
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@61815dcd50bd041e203e49132bacad1fd04d2708 # v5.1.1
         with:
@@ -60,8 +64,10 @@ jobs:
             --include "*.json" \
             --include "*.txt"
 
-          # Static assets: long cache
+          # Static assets: long cache. --delete removes assets the build no longer has
+          # (replaced images, old processed_images), as the first sync does for pages.
           aws s3 sync public/ s3://nnix.com \
+            --delete \
             --cache-control "max-age=31536000, immutable" \
             --exclude "*.html" \
             --exclude "*.xml" \

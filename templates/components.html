@@ -1,9 +1,30 @@
 {# Tera 2 components. Available in every template and in markdown content, no import needed. #}
 
-{% component img(id: string, alt: string = "", class: string = "", caption: string = "") %}
+{% component img(id: string, alt: string = "", class: string = "", caption: string = "", webp: bool = true, lazy: bool = true, sizes: string = "(min-width: 764px) 727px, calc(100vw - 37px)") %}
+{#- Local JPEG/PNG images also get WebP copies at 750, 1100 and 1500 px (1x, phones and 2x for
+    the 80ch = 727 px column; never upscaled) and the browser picks one. ?h= is the source's
+    hash: processed names don't change when an image is replaced in place, and these files are
+    cached for a year. The original stays the <img> fallback, so og:image (head.html) and
+    browsers without WebP get what they always did. GIFs (animations) and remote images pass
+    through. webp={false} skips an image the WebP encoder rejects (grayscale JPEG);
+    lazy={false} for an image at the top of a page; sizes="…" when it shows narrower. -#}
 <div {% if class %}class="{{class}}"{% endif %}>
-  {% set meta = get_image_metadata(path=id, allow_missing=true) %}
-  <img src="{{id}}" alt="{{alt}}"{% if meta %} width="{{ meta.width }}" height="{{ meta.height }}"{% endif %} loading="lazy">
+  {%- set ext = id | split(pat=".") | last | lower %}
+  {%- set meta = get_image_metadata(path=id, allow_missing=true) %}
+  {%- if webp and meta and id is starting_with(pat="/") and ext != "gif" %}
+    {%- if ext == "png" %}{% set q = 100 %}{% else %}{% set q = 80 %}{% endif %}
+    {%- set h = "?h=" ~ (get_hash(path=id, sha_type=256, base64=false) | truncate(length=12, end="")) %}
+    {%- set a = resize_image(path=id, width=750, height=20000, op="fit", format="webp", quality=q) %}
+    {%- set srcset = a.url ~ h ~ " " ~ a.width ~ "w" %}
+    {%- if meta.width > 750 %}{% set b = resize_image(path=id, width=1100, height=20000, op="fit", format="webp", quality=q) %}{% set srcset = srcset ~ ", " ~ b.url ~ h ~ " " ~ b.width ~ "w" %}{% endif %}
+    {%- if meta.width > 1100 %}{% set c = resize_image(path=id, width=1500, height=20000, op="fit", format="webp", quality=q) %}{% set srcset = srcset ~ ", " ~ c.url ~ h ~ " " ~ c.width ~ "w" %}{% endif %}
+  <picture>
+    <source type="image/webp" srcset="{{ srcset }}" sizes="{{ sizes }}">
+    <img src="{{id}}" alt="{{alt}}" width="{{ meta.width }}" height="{{ meta.height }}"{% if lazy %} loading="lazy"{% endif %} decoding="async">
+  </picture>
+  {%- else %}
+  <img src="{{id}}" alt="{{alt}}"{% if meta %} width="{{ meta.width }}" height="{{ meta.height }}"{% endif %}{% if lazy %} loading="lazy"{% endif %} decoding="async">
+  {%- endif %}
   {% if caption %}<div class="caption">{{caption}}</div>{% endif %}
 </div>
 {% endcomponent img %}

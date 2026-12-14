@@ -90,7 +90,7 @@
 {% endblock metatags %}
 
 {% block css %}
-<link rel="stylesheet" type="text/css" href="{{ get_url(path='/style.css', trailing_slash=false) | safe }}"/>
+<link rel="stylesheet" type="text/css" href="{{ get_url(path='/style.css', trailing_slash=false, cachebust=true) | safe }}"/>
 {% endblock css %}
 
 {% set is_home = url == config.base_url or url == config.base_url ~ '/' %}

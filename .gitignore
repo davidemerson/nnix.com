@@ -1,3 +1,5 @@
 
 .DS_Store
 public/
+# Zola writes resized images here at build time (CI rebuilds them on every deploy).
+static/processed_images/

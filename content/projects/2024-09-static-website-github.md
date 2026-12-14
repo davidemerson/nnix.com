@@ -1,5 +1,5 @@
 +++
-title = "nnix.com"
+title = "Building nnix.com"
 slug = "nnix"
 date = 2026-04-07
 description = "a cheap way to host a simple static blog."
