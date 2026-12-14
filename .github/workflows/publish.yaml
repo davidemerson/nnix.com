@@ -49,21 +49,24 @@ jobs:
 
       - name: Sync to S3
         run: |
-          # HTML/XML/JSON: short cache
+          # HTML/XML/JSON/TXT: short cache (.txt = robots.txt and .well-known/security.txt,
+          # which must not sit in browser caches for a year)
           aws s3 sync public/ s3://nnix.com \
             --delete \
             --cache-control "max-age=300, must-revalidate" \
             --exclude "*" \
             --include "*.html" \
             --include "*.xml" \
-            --include "*.json"
+            --include "*.json" \
+            --include "*.txt"
 
           # Static assets: long cache
           aws s3 sync public/ s3://nnix.com \
             --cache-control "max-age=31536000, immutable" \
             --exclude "*.html" \
             --exclude "*.xml" \
-            --exclude "*.json"
+            --exclude "*.json" \
+            --exclude "*.txt"
 
       - name: Invalidate CloudFront cache
         run: |
