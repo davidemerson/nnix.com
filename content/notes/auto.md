@@ -88,34 +88,10 @@ description = "a haynes manual for me: the car"
     <th colspan="4">gearbox</th>
   </tr>
   <tr>
-    <td>manual: drain and filler plugs</td>
+    <td>drain and filler plugs</td>
     <td>M22</td>
     <td>40 ±2</td>
     <td>new sealing rings; fill to the lower edge of the filler hole; 3.0 L with the differential [WSM, forum]</td>
-  </tr>
-  <tr>
-    <td>PDK: gear oil fill and drain plugs</td>
-    <td>⬢8, M18×1.5</td>
-    <td>27 †</td>
-    <td>new plugs [forum]</td>
-  </tr>
-  <tr>
-    <td>PDK: small differential drain plug</td>
-    <td>⬢5</td>
-    <td>10 †</td>
-    <td>[forum]</td>
-  </tr>
-  <tr>
-    <td>PDK: clutch oil pan drain plug</td>
-    <td>T30 (one owner says T27)</td>
-    <td>15</td>
-    <td>new plug; setting the clutch oil level needs PIWIS or the temperature-controlled fill [forum, LN]</td>
-  </tr>
-  <tr>
-    <td>PDK: clutch oil pan screws</td>
-    <td>—</td>
-    <td>2.7</td>
-    <td>[forum, LN]</td>
   </tr>
   <tr>
     <th colspan="4">suspension &amp; steering</th>
@@ -300,7 +276,7 @@ description = "a haynes manual for me: the car"
 </table>
 </div>
 
-For the 2013–16 Cayman with the base 2.7 engine, manual or PDK. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; T Torx, E external Torx. "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
+For the 2013–16 Cayman with the base 2.7 engine and the manual gearbox. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; T Torx, E external Torx. "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
 
 Sources:
 
@@ -308,10 +284,9 @@ Sources:
 - **PAG:** Porsche documents: the [981 wheel bulletin](https://static.nhtsa.gov/odi/tsbs/2021/MC-10198966-0001.pdf), recall [AMB7](https://static.nhtsa.gov/odi/tsbs/2021/MC-10204073-0001.pdf) (renewed caliper bolts and suspension nuts), the [Cayman](https://www.rennmeisterllc.com/wp-content/uploads/2025/10/981-PSE.pdf) and [Boxster](https://static.nhtsa.gov/odi/tsbs/2015/MC-10198532-9999.pdf) sport exhaust retrofit instructions, recall [AD04](https://static.nhtsa.gov/odi/rcl/2013/RCRIT-13V502-1700.pdf) (seat screws), and the [GT4 rear axle bulletin](https://static.nhtsa.gov/odi/tsbs/2016/MC-10188266-0001.pdf).
 - **WSM:** workshop manual figures quoted by owners: [981 brakes](https://rennlist.com/forums/981-forum/1200944-torque-values-bolts-and-nuts-981-cs.html), [991 oil change](https://rennlist.com/forums/991-diy/710614-991-diy-oil-change-2.html), [991 spark plugs](https://rennlist.com/forums/991/907308-spark-plug-torque.html), [ignition coils](https://rennlist.com/forums/991-turbo/1205225-misfire-detected.html), [manual gearbox oil](https://rennlist.com/forums/gt4/933658-transmission-transaxle-oil-type-quantity-diy-2.html).
 - **X73:** one owner's [X73 suspension install notes](https://rennlist.com/forums/diy-boxster-and-cayman-diy/1249362-981-boxster-cayman-diy-x73-suspension-install-notes.html) (2014 Cayman S PDK); no manual cited.
-- **forum:** other owners on Rennlist: [oil filter](https://rennlist.com/forums/981-forum/916299-2014-cayman-drain-plug-tool.html), [PDK service](https://rennlist.com/forums/981-forum/1179646-981-pdk-service-do-it-yourself.html), [PDK gear oil](https://rennlist.com/forums/987-981-forum/1080116-diy-gear-oil-change-on-981s-pdk.html), [PDK clutch oil](https://rennlist.com/forums/981-forum/1089940-diy-981-pdk-clutch-side-fluid-change.html), [front subframe](https://rennlist.com/forums/987-forum/1180128-front-subframe-torque-specs.html), [drop links](https://rennlist.com/forums/gt4-spyder/919673-help-needed-sway-bar-adjustment-track-side.html), [strut mounts](https://rennlist.com/forums/981-forum/1137472-imstimpy-s-981-s-track-build-journal.html), [exhaust and seats](https://rennlist.com/forums/981-forum/1275875-pse-install-notes.html).
-- **LN:** LN Engineering, [PDK clutch oil service](https://docs.lnengineering.com/article/46-porsche-sports-car-pdk-clutch-oil-service).
+- **forum:** other owners on Rennlist: [oil filter](https://rennlist.com/forums/981-forum/916299-2014-cayman-drain-plug-tool.html), [front subframe](https://rennlist.com/forums/987-forum/1180128-front-subframe-torque-specs.html), [drop links](https://rennlist.com/forums/gt4-spyder/919673-help-needed-sway-bar-adjustment-track-side.html), [strut mounts](https://rennlist.com/forums/981-forum/1137472-imstimpy-s-981-s-track-build-journal.html), [exhaust and seats](https://rennlist.com/forums/981-forum/1275875-pse-install-notes.html).
 
-Sources disagree, so these are left out: drive shaft to gearbox flange bolts (80, 108, and 35 + 90° on the 718; Porsche changed this joint on the 997 PDK) and the PDK clutch oil fill plug (27, 30, or 35 ±3 with the engine running). No reliable figure found for: coolant drains, brake bleed screws, strut piston rod nuts, engine and gearbox mounts, wheel bearings and hub carriers, rear axle side sections, battery terminals (hand-tight in the one 981 guide), cabin and engine air filter housings, oxygen sensors.
+Sources disagree on the drive shaft to gearbox flange bolts (80, 108, and 35 + 90° on the 718; Porsche changed this joint on the 997 PDK), so they are left out. No reliable figure found for: coolant drains, brake bleed screws, strut piston rod nuts, engine and gearbox mounts, wheel bearings and hub carriers, rear axle side sections, battery terminals (hand-tight in the one 981 guide), cabin and engine air filter housings, oxygen sensors.
 
 ## maintenance procedures
 ### oil change
