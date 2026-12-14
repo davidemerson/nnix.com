@@ -32,8 +32,8 @@ description = "a haynes manual for me: the motorcycle"
   <tr>
     <td>rear axle nut</td>
     <td>⬡36, 12-point</td>
-    <td>145 / 180</td>
-    <td>the 2015 and 2016 owner’s manuals say 145, the 2017 and later ones 180; grease the thread (Shell Retinax HDX2) [OM]</td>
+    <td>180</td>
+    <td>from the 2017 and later owner’s manuals and the 2015–17 European edition; the 2015 and 2016 manuals say 145; grease the thread (Shell Retinax HDX2) [OM]</td>
   </tr>
   <tr>
     <td>chain adjuster screws</td>
@@ -114,13 +114,13 @@ description = "a haynes manual for me: the motorcycle"
     <td>bar riser mount</td>
     <td>⬡15</td>
     <td>60</td>
-    <td>no 821 figure found</td>
+    <td>aftermarket bars [Rizoma]</td>
   </tr>
   <tr>
     <td>bar clamp</td>
     <td>⬢6</td>
     <td>24</td>
-    <td>no 821 figure found; the Monster 1200 S and 1100 use 25</td>
+    <td>aftermarket bars [Rizoma]</td>
   </tr>
   <tr>
     <td>rear brake hose grommet, on swingarm</td>
@@ -152,8 +152,8 @@ description = "a haynes manual for me: the motorcycle"
   <tr>
     <td>oil filter</td>
     <td>filter-wrench</td>
-    <td>11</td>
-    <td>Ducati raised this to 13 ±1 in 2022; oil the seal [TT]</td>
+    <td>13 ±1</td>
+    <td>Ducati raised this from 11 in 2022; oil the seal [TT]</td>
   </tr>
   <tr>
     <td>spark plugs</td>
@@ -279,6 +279,7 @@ Sources:
 - **1200R/939:** Ducati bulletins for the 2016 [Monster 1200 R](https://static.nhtsa.gov/odi/tsbs/2016/MC-10206710-9999.pdf) and [Hypermotard 939](https://static.nhtsa.gov/odi/tsbs/2016/MC-10206706-9999.pdf). Other bikes, used only to back up a figure.
 - **MS:** [maintenanceschedule.com](https://maintenanceschedule.com/ducati-monster-821-maintenance-schedule/), a third-party page that says its figures come from the service manual.
 - **forum:** ducatimonster.org threads on the [front axle](https://www.ducatimonster.org/threads/monster-821-front-axle-nut-torque.319425/) and the [calipers](https://www.ducatimonster.org/threads/front-caliper-mounting-bolt-torque-spec.345714/).
+- **Rizoma:** the fitting instructions for the aftermarket bars and risers.
 - **R&amp;G:** [R&amp;G crash protector instructions](https://cdn.shopify.com/s/files/1/1502/8810/files/prn011676_ducati_monster_821_1200_crash_protection.pdf) for the Monster 821 and 1200.
 
 No reliable figure found for: front banjo bolts, bleed valves, master cylinder clamps and levers, fork clamps and caps, steering head, swingarm pivot, shock bolts, axle pinch bolts, side stand, exhaust, valve covers, timing belt tensioners, fuel tank, mirrors.

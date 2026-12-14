@@ -41,7 +41,7 @@ description = "a haynes manual for me: the car"
   </tr>
   <tr>
     <td>front caliper mounting bolts</td>
-    <td>M12×1.5, 77 mm (base) or 85 mm (S, GTS)</td>
+    <td>M12×1.5×77</td>
     <td>85</td>
     <td>new bolts every time [WSM, forum]</td>
   </tr>
@@ -91,7 +91,7 @@ description = "a haynes manual for me: the car"
     <td>manual: drain and filler plugs</td>
     <td>M22</td>
     <td>40 ±2</td>
-    <td>new sealing rings; fill to the lower edge of the filler hole; 3.0 L (base) or 3.2 L (S) with the differential [WSM, forum]</td>
+    <td>new sealing rings; fill to the lower edge of the filler hole; 3.0 L with the differential [WSM, forum]</td>
   </tr>
   <tr>
     <td>PDK: gear oil fill and drain plugs</td>
@@ -300,7 +300,7 @@ description = "a haynes manual for me: the car"
 </table>
 </div>
 
-For the 2013–16 Cayman, base 2.7 and S 3.4, manual or PDK. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; T Torx, E external Torx. "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
+For the 2013–16 Cayman with the base 2.7 engine, manual or PDK. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; T Torx, E external Torx. "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
 
 Sources:
 
