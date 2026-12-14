@@ -2,7 +2,6 @@
 title = "David's Vermouth"
 slug = "davids-vermouth"
 date = 2025-06-26
-aliases = ["/food/vermouth/"]
 description = "Recipe featuring star anise and white wine"
 [taxonomies]
   foodcategory = ["drinks"]

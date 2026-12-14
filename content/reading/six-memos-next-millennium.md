@@ -2,7 +2,6 @@
 title = "Six Memos for the Next Millennium"
 description = "Six Memos for the Next Millennium by Italo Calvino (1988). Picnic read, and yet a 5/5."
 date = 2026-09-02
-aliases = ["/reading/six-memos-next-milennium/"]
 [taxonomies]
   readstate = ["read"]
   authorname = ["Calvino, Italo"]

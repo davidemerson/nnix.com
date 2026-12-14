@@ -8,13 +8,13 @@ Herein are numerous gaps and omissions.
 
 <ul>
 	<li>
-	<a href="/projects">projects</a>
+	<a href="/projects/">projects</a>
 	</li>
 	<li>
-	<a href="/reading">reading</a>
+	<a href="/reading/">reading</a>
 	</li>
 	<li>
-	<a href="/food">food</a>
+	<a href="/food/">food</a>
 	</li>
 </ul>
 <br>

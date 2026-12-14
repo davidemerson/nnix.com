@@ -2,7 +2,6 @@
 title = "Spanakopita"
 slug = "spanakopita"
 date = 2025-06-26
-aliases = ["/food/spanikopita/"]
 description = "Recipe featuring spinach, feta, and oiled filo"
 [taxonomies]
   foodcategory = ["main"]

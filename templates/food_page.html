@@ -1,5 +1,67 @@
 {% extends "base.html" %}
 
+{% block head_extra %}
+{#- schema.org Recipe, read from the rendered page: list items (or plain lines) under each
+    "Ingredients" heading, and list items and paragraphs under each "Procedure" heading (up
+    to the next h1/h2). Pages holding several recipes contribute all their sections. -#}
+{% set_global ingredients_json = "" %}
+{% set_global steps_json = "" %}
+{% set ing_parts = page.content | split(pat='>Ingredients</h') %}
+{% for part in ing_parts[1:] %}
+  {% set region = part | split(pat='>Procedure</h') | first %}
+  {#- a few recipes have no list, just plain lines in a paragraph: then one ingredient per line.
+      Where there is a list, paragraphs are notes and are skipped. -#}
+  {% if '<li>' in region %}
+    {% set items = region | split(pat='<li>') %}
+  {% else %}
+    {% set items = region | replace(from="<p>", to="<li>") | replace(from="</p>", to="</li>") | split(pat='<li>') %}
+  {% endif %}
+  {% for item in items[1:] %}
+    {% set lines = item | split(pat='</li>') | first | split(pat="\n") %}
+    {% for line in lines %}
+      {% set text = line | striptags | replace(from="&lt;", to="<") | replace(from="&gt;", to=">") | replace(from="&quot;", to='"') | replace(from="&#39;", to="'") | replace(from="&amp;", to="&") | trim %}
+      {% if text %}
+        {% set text_json = text | json_encode %}
+        {% if ingredients_json %}{% set_global ingredients_json = ingredients_json ~ "," %}{% endif %}
+        {% set_global ingredients_json = ingredients_json ~ text_json %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+{% endfor %}
+{% set proc_parts = page.content | split(pat='>Procedure</h') %}
+{% for part in proc_parts[1:] %}
+  {% set region = part | split(pat='>Ingredients</h') | first | split(pat='<h2') | first | split(pat='<h1') | first | replace(from="<p>", to="<li>") | replace(from="</p>", to="</li>") %}
+  {% set items = region | split(pat='<li>') %}
+  {% for item in items[1:] %}
+    {% set text = item | split(pat='</li>') | first | striptags | replace(from="&lt;", to="<") | replace(from="&gt;", to=">") | replace(from="&quot;", to='"') | replace(from="&#39;", to="'") | replace(from="&amp;", to="&") | trim %}
+    {% if text %}
+      {% set text_json = text | json_encode %}
+      {% if steps_json %}{% set_global steps_json = steps_json ~ "," %}{% endif %}
+      {% set_global steps_json = steps_json ~ '{"@type":"HowToStep","text":' ~ text_json ~ '}' %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% set_global category = "" %}
+{% if page.taxonomies.foodcategory %}
+  {% set cat_key = page.taxonomies.foodcategory | first %}
+  {% set_global category = config.extra.food_categories[cat_key] or cat_key %}
+{% endif %}
+{% if ingredients_json %}
+<script type="application/ld+json">
+{"@context":"https://schema.org",
+"@type":"Recipe",
+"name":{{ page.title | json_encode | safe }},
+{% if page.description %}"description":{{ page.description | json_encode | safe }},
+{% endif %}"url":{{ page.permalink | json_encode | safe }},
+{% if page.date %}"datePublished":{{ page.date | json_encode | safe }},
+{% endif %}{% if category %}"recipeCategory":{{ category | json_encode | safe }},
+{% endif %}"author":{"@type":"Person","name":{{ config.extra.author | json_encode | safe }},"url":"https://nnix.com/"},
+"recipeIngredient":[{{ ingredients_json | safe }}]{% if steps_json %},
+"recipeInstructions":[{{ steps_json | safe }}]{% endif %}}
+</script>
+{% endif %}
+{% endblock head_extra %}
+
 {% block content %}
 <div><a href=".." aria-label="up one level">&lt;&lt;&lt;</a></div>
 

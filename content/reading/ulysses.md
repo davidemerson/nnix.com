@@ -10,4 +10,4 @@ date = 2021-03-12
   recommender = ["Peter F."]
 +++
 
-Ulysses is my favorite book. I have a whole guide on how to read it [here](https://nnix.com/projects/ulysses).
+Ulysses is my favorite book. I have a whole guide on how to read it [here](https://nnix.com/projects/ulysses/).

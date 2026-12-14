@@ -5,8 +5,26 @@
 <link rel="preload" href="/fonts/nnixbook.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- opengraph and favicons -->
-<link rel="icon" href="{{ get_url(path='favicon.svg', trailing_slash=false) | safe }}?v=2">
-<meta property="og:image" content="{{ get_url(path='nnix.png', trailing_slash=false) | safe }}">
+<link rel="icon" href="{{ get_url(path='favicon.ico', trailing_slash=false) | safe }}" sizes="32x32">
+<link rel="icon" href="{{ get_url(path='favicon.svg', trailing_slash=false) | safe }}?v=2" type="image/svg+xml">
+{# og:image: front-matter extra.image, else the page's first image, else the site image #}
+{% set default_image = get_url(path='nnix.png', trailing_slash=false) %}
+{% set_global og_image = default_image %}
+{% if page?.extra?.image %}
+  {% set_global og_image = page.extra.image %}
+{% elif page?.content %}
+  {% if '<img src="' in page.content %}
+    {% set img_parts = page.content | split(pat='<img src="') %}
+    {% set_global og_image = img_parts[1] | split(pat='"') | first %}
+  {% endif %}
+{% endif %}
+{% if og_image is starting_with(pat="/") %}
+  {% set_global og_image = config.base_url ~ og_image %}
+{% elif og_image is not starting_with(pat="http") %}
+  {% set_global og_image = page.permalink ~ og_image %}
+{% endif %}
+<meta property="og:image" content="{{ og_image | safe }}">
+<meta name="twitter:card" content="{% if og_image == default_image %}summary{% else %}summary_large_image{% endif %}">
 <link rel="apple-touch-icon" sizes="180x180" href="{{ get_url(path='apple-touch-icon.png', trailing_slash=false) | safe }}">
 <link rel="manifest" href="{{ get_url(path='manifest.json', trailing_slash=false) | safe }}">
 <link rel="alternate" type="application/rss+xml" title="nnix.com" href="{{ get_url(path='rss.xml', trailing_slash=false) | safe }}">
@@ -75,21 +93,28 @@
 <link rel="stylesheet" type="text/css" href="{{ get_url(path='/style.css', trailing_slash=false) | safe }}"/>
 {% endblock css %}
 
+{% set is_home = url == config.base_url or url == config.base_url ~ '/' %}
+{% set is_project = page?.permalink and page.components | first == "projects" %}
 <script type="application/ld+json">
-{"name":"nnix",
+{"@context":"https://schema.org",
+"@type":"{% if is_home %}WebSite{% elif is_project %}Article{% else %}WebPage{% endif %}",
+"name":{{ title | json_encode | safe }},
+"headline":{{ title | json_encode | safe }},
 "description":{{ description | json_encode | safe }},
-"@type":"{% if url == config.base_url or url == config.base_url ~ '/' %}WebSite{% else %}WebPage{% endif %}",
 "url":{{ url | json_encode | safe }},
-"sameAs" : [
+{% if is_project and page.date %}"datePublished":{{ page.date | json_encode | safe }},
+{% endif %}{% if is_project and page.updated %}"dateModified":{{ page.updated | json_encode | safe }},
+{% endif %}{% if og_image != default_image %}"image":{{ og_image | json_encode | safe }},
+{% endif %}"author":{"@type":"Person",
+  "name":{{ config.extra.author | json_encode | safe }},
+  "url":"https://nnix.com/",
+  "sameAs":[
    "https://davidemerson.com",
-   "https://nnix.com",
    "https://cherubgyre.com",
    "https://refmark.com",
    "https://www.linkedin.com/in/davidemerson",
    "https://github.com/davidemerson",
    "https://merveilles.town/@d"
-   ],
-"headline":{{ title | json_encode | safe }},
-"@context":"http://schema.org"}</script>
+   ]}}</script>
 <style>* { cursor: url("/icons/cursor.png"), auto; } </style>
 <meta name="format-detection" content="telephone=no">
