@@ -19,14 +19,14 @@ jobs:
       # Actions are pinned to full commit SHAs so a moved or hijacked tag cannot
       # run new code in a job that holds AWS credentials.
       - name: Checkout Repository
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Install Zola
-        uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
-          tool: zola@0.23.4
+          tool: zola@0.23.6
 
       - name: Generate Current Unix Epoch
         id: get_epoch
@@ -44,7 +44,7 @@ jobs:
         run: python3 scripts/check-links.py public https://nnix.com
 
       - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@61815dcd50bd041e203e49132bacad1fd04d2708 # v5.1.1
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           # IAM role trusts only this repo's main branch via GitHub OIDC.
           role-to-assume: arn:aws:iam::898642702237:role/nnix-com-github-deploy
