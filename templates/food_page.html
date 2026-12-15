@@ -46,11 +46,38 @@
   {% set cat_key = page.taxonomies.foodcategory | first %}
   {% set_global category = config.extra.food_categories[cat_key] or cat_key %}
 {% endif %}
-{% if ingredients_json %}
+{#- image: Google requires one for a Recipe ("image of the completed dish") and flags a Recipe
+    without it as a critical error, so a recipe page carries Recipe markup only once it has a
+    photo, named in its front matter:
+        [extra]
+        image = "/images/food/steak.jpg"     (a file under static/; also the page's og:image)
+    Never the page's other images or the site logo: Google requires the image to show the dish.
+    A local photo becomes three JPEG crops, 1:1, 4:3 and 16:9 as Google recommends, each the
+    largest of its shape the photo holds, at most 1600 px wide (never upscaled). ?h= is the
+    source's hash, as in the img component: processed names don't change when a photo is
+    replaced in place. A full URL (https://…) is used as it is. -#}
+{% set_global recipe_images = "" %}
+{% set img = page.extra?.image %}
+{% if img and img is starting_with(pat="http") %}
+  {% set_global recipe_images = img | json_encode %}
+{% elif img %}
+  {% set meta = get_image_metadata(path=img) %}
+  {% set h = "?h=" ~ (get_hash(path=img, sha_type=256, base64=false) | truncate(length=12, end="")) %}
+  {% for shape in [[1, 1], [4, 3], [16, 9]] %}
+    {% set w = meta.width %}
+    {% if meta.height * shape[0] / shape[1] < w %}{% set w = (meta.height * shape[0] / shape[1]) | int %}{% endif %}
+    {% if w > 1600 %}{% set w = 1600 %}{% endif %}
+    {% set crop = resize_image(path=img, width=w, height=(w * shape[1] / shape[0]) | round | int, op="fill", format="jpg", quality=80) %}
+    {% if recipe_images %}{% set_global recipe_images = recipe_images ~ "," %}{% endif %}
+    {% set_global recipe_images = recipe_images ~ ((crop.url ~ h) | json_encode) %}
+  {% endfor %}
+{% endif %}
+{% if ingredients_json and recipe_images %}
 <script type="application/ld+json">
 {"@context":"https://schema.org",
 "@type":"Recipe",
 "name":{{ page.title | json_encode | safe }},
+"image":[{{ recipe_images | safe }}],
 {% if page.description %}"description":{{ page.description | json_encode | safe }},
 {% endif %}"url":{{ page.permalink | json_encode | safe }},
 {% if page.date %}"datePublished":{{ page.date | json_encode | safe }},
