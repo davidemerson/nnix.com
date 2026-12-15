@@ -269,7 +269,7 @@ description = "a haynes manual for me: the motorcycle"
 </table>
 </div>
 
-⬡ hex socket or spanner size, ⬢ Allen key size, in mm. A number in brackets, like (42), is the item number in the figure of the cited Ducati document. **†** only one unofficial source was found for this bike: check the workshop manual before relying on it. The 2015–17 Monster 821 has a double-sided swingarm, and Ducati's bulletins treat every 2015–17 version as one chassis.
+⬡ hex socket or spanner size, ⬢ Allen key size, in mm; ✶ Torx, ✶E external Torx; ⊕ cross head, PH Phillips or PZ Pozidriv; ⊖ slotted, blade width in mm; ■ square (Robertson). A number in brackets, like (42), is the item number in the figure of the cited Ducati document. **†** only one unofficial source was found for this bike: check the workshop manual before relying on it. The 2015–17 Monster 821 has a double-sided swingarm, and Ducati's bulletins treat every 2015–17 version as one chassis.
 
 Sources:
 

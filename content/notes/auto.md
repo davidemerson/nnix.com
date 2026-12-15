@@ -80,7 +80,7 @@ description = "a haynes manual for me: the car"
   </tr>
   <tr>
     <td>ignition coil screws</td>
-    <td>T30</td>
+    <td>✶30</td>
     <td>10</td>
     <td>991 and 997.2 workshop figure [WSM]</td>
   </tr>
@@ -104,7 +104,7 @@ description = "a haynes manual for me: the car"
   </tr>
   <tr>
     <td>anti-roll bar drop links, front and rear</td>
-    <td>M10×1.5 collar nut ⬡16; hold the stud with T30</td>
+    <td>M10×1.5 collar nut ⬡16; hold the stud with ✶30</td>
     <td>40 + 30°</td>
     <td>new nut; tighten with the bar unloaded [forum, X73, PAG]</td>
   </tr>
@@ -233,7 +233,7 @@ description = "a haynes manual for me: the car"
   </tr>
   <tr>
     <td>front seats to floor</td>
-    <td>4× M10×28 per seat, E12</td>
+    <td>4× M10×28 per seat, ✶E12</td>
     <td>50 †</td>
     <td>new screws [forum; renewal per PAG]</td>
   </tr>
@@ -257,7 +257,7 @@ description = "a haynes manual for me: the car"
   </tr>
   <tr>
     <td>exhaust headers to cylinder head</td>
-    <td>E12</td>
+    <td>✶E12</td>
     <td>30 †</td>
     <td>[forum]</td>
   </tr>
@@ -276,7 +276,7 @@ description = "a haynes manual for me: the car"
 </table>
 </div>
 
-For the 2013–16 Cayman with the base 2.7 engine and the manual gearbox. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; T Torx, E external Torx. "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
+For the 2013–16 Cayman with the base 2.7 engine and the manual gearbox. ⬡ hex socket or spanner size, ⬢ Allen key size, in mm; ✶ Torx, ✶E external Torx; ⊕ cross head, PH Phillips or PZ Pozidriv; ⊖ slotted, blade width in mm; ■ square (Robertson). "+ 90°" means torque, then turn a further 90°. **†** only one unofficial source was found: check the workshop manual before relying on it.
 
 Sources:
 
