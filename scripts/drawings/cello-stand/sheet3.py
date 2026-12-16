@@ -7,9 +7,9 @@ OUT.mkdir(parents=True, exist_ok=True)
 from cad import *
 from cad import mm
 from geom import *
-import cairosvg
+import cad
 def save(sh, name):
-    cairosvg.svg2png(bytestring=sh.svg().encode(), write_to=str(OUT / f"{name}.png"), output_width=sh.w*2)
+    cad.save(sh, OUT, name)
 def L(P):   # world -> local (o, s)
     d = (P[0]-B[0], P[1]-B[1])
     return (d[0]*n[0]+d[1]*n[1], d[0]*u[0]+d[1]*u[1])
@@ -61,14 +61,14 @@ v.dimH((O_SLAB1, S_SLAB0), (O_LIP1, S_SLAB0), S_SLAB0-1.0, "", side=-1, arrows_o
 sh.text(v.P((3.15, S_SLAB0-1.15)), mm(1), size=14, anchor="start")
 v.dimH((O_STRIP0, 9.5), (O_STRIP1, 9.5), 11.7, "", side=1, arrows_out=True)
 sh.text(v.P((0.0, 12.0)), '1/8" strip', size=14, anchor="end")
-v.leader((O_SLAB0+0.1, 8.95), (-2.6, 8.2), "insert ≤12 mm", size=14, anchor="end")
-v.leader((-0.5, 5.0), (-2.6, 6.2), "upper column", size=14, anchor="end")
+v.leader((O_SLAB0+0.1, 8.95), (-2.6, 8.1), "insert ≤12 mm", size=14, anchor="end")
+v.leader((-0.5, 7.4), (-2.6, 6.9), "upper column", size=14, anchor="end")
 v.leader(L((-0.5, By-3.0)), (-3.0, -4.4), "lower column", size=14, anchor="end")
-v.leader((0.0, S_TOP-0.06), (-2.3, S_TOP+0.9), "1/8\" cap", size=14, anchor="end")
+v.leader((0.0, S_TOP-0.06), (-2.6, S_TOP-0.6), "1/8\" cap", size=14, anchor="end")
 v.leader((1.9, -0.6), (3.4, -3.3), "walnut lip, glued", size=14)
 v.leader((-0.45, 0.02), (-2.6, -2.7), "weld; check 20°", size=14, anchor="end")
 v.leader((O_STRIP0-0.02, 1.4), (-2.6, 3.0), "stitch weld", size=14, anchor="end")
-sh.title((30, 805), 5, "Head, side, drawn upright", "installed tilted 20° back; mm", width=420)
+sh.title((30, 805), 5, "Head, side, drawn upright", "installed tilted 20° back", width=420)
 save(sh, "05-head")
 
 # ---- view 6: section at a bolt ----

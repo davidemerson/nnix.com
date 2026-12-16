@@ -1,10 +1,12 @@
 """nnix.com drawing kit: a small 2D CAD layer that writes SVG and rasterizes with cairosvg.
 House rules live in STANDARD.md next to this file. Needs: cairosvg, cairocffi, and the fonts
 Futura PT and Berkeley Mono installed locally (they are licensed, so they are not in this repo)."""
-import math, re, subprocess
+import math, os, re, subprocess
 from fractions import Fraction
 
-RED = "#d40000"
+NAVY = "#1b2a4e"       # dimensions, leaders, callouts (same navy as Julian's list links)
+CLEAR = 28             # px kept clear around every title block
+MARGIN = 8             # px kept clear inside the sheet edge
 INK = "#000"
 SANS = "Futura PT"
 MONO = "Berkeley Mono"
@@ -33,9 +35,9 @@ def frac(v, den=32, unit='"'):
     return ("-" if neg else "") + s + unit
 
 def mm(v_in):
-    """inches -> mm, rounded to the nearest 0.5 mm, unit implied (drawing standard)."""
+    """inches -> mm, rounded to the nearest 0.5 mm, with its unit (drawing standard)."""
     r = round(v_in * 25.4 * 2) / 2
-    return f"{r:g}"
+    return f"{r:g} mm"
 
 def esc(t):
     return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -54,22 +56,57 @@ class Sheet:
     def __init__(self, w, h):
         self.w, self.h = w, h
         self.el = []
+        self.boxes, self.title_groups, self._in_title = [], [], False
+    def _box(self, pts, pad=1.0):
+        xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+        b = (min(xs)-pad, min(ys)-pad, max(xs)+pad, max(ys)+pad)
+        (self.title_groups[-1] if self._in_title else self.boxes).append(b)
+    def _text_box(self, p, w, size, anchor, rot, dy):
+        x0 = p[0] - {"start": 0, "middle": w/2, "end": w}[anchor]
+        y = p[1] + dy
+        cs = [(x0, y-size*0.78), (x0+w, y-size*0.78), (x0+w, y+size*0.25), (x0, y+size*0.25)]
+        if rot:
+            a = math.radians(rot); c, s_ = math.cos(a), math.sin(a)
+            cs = [(p[0]+(x-p[0])*c-(yy-p[1])*s_, p[1]+(x-p[0])*s_+(yy-p[1])*c) for x, yy in cs]
+        self._box(cs, pad=0)
+    def check(self, name=""):
+        """fail the build if anything crowds a title block or runs off the sheet.
+        DRAW_WARN=1 in the environment prints the problems and renders anyway, for layout work."""
+        bad = []
+        for g in self.title_groups:
+            tb = (min(b[0] for b in g), min(b[1] for b in g), max(b[2] for b in g), max(b[3] for b in g))
+            z = (tb[0]-CLEAR, tb[1]-CLEAR, tb[2]+CLEAR, tb[3]+CLEAR)
+            for b in self.boxes:
+                if b[0] < z[2] and b[2] > z[0] and b[1] < z[3] and b[3] > z[1]:
+                    bad.append(f"{name}: content at {tuple(round(v) for v in b)} is within {CLEAR}px of the title block {tuple(round(v) for v in tb)}")
+        for b in self.boxes + [b for g in self.title_groups for b in g]:
+            if b[0] < MARGIN-1 or b[1] < MARGIN-1 or b[2] > self.w-MARGIN+1 or b[3] > self.h-MARGIN+1:
+                bad.append(f"{name}: content at {tuple(round(v) for v in b)} runs into the {MARGIN}px sheet margin")
+        if bad:
+            if os.environ.get("DRAW_WARN"):
+                print("\n".join(bad))
+            else:
+                raise SystemExit("\n".join(bad))
     def view(self, ox, oy, s):
         return View(self, ox, oy, s)
     def add(self, s):
         self.el.append(s)
     # --- raw px primitives ---
     def line(self, a, b, cls="obj"):
+        self._box([a, b])
         self.add(f'<line class="{cls}" x1="{a[0]:.2f}" y1="{a[1]:.2f}" x2="{b[0]:.2f}" y2="{b[1]:.2f}"/>')
     def poly(self, pts, cls="obj", close=True):
         tag = "polygon" if close else "polyline"
         p = " ".join(f"{x:.2f},{y:.2f}" for x, y in pts)
+        self._box(pts)
         self.add(f'<{tag} class="{cls}" points="{p}"/>')
     def circle(self, c, r, cls="obj"):
+        self._box([(c[0]-r, c[1]-r), (c[0]+r, c[1]+r)])
         self.add(f'<circle class="{cls}" cx="{c[0]:.2f}" cy="{c[1]:.2f}" r="{r:.2f}"/>')
     def ellipse(self, c, rx, ry, cls="obj"):
+        self._box([(c[0]-rx, c[1]-ry), (c[0]+rx, c[1]+ry)])
         self.add(f'<ellipse class="{cls}" cx="{c[0]:.2f}" cy="{c[1]:.2f}" rx="{rx:.2f}" ry="{ry:.2f}"/>')
-    def text(self, p, t, size=15, anchor="middle", rot=0, color=RED, weight="normal", dy=0, mono=None, plain=False):
+    def text(self, p, t, size=15, anchor="middle", rot=0, color=NAVY, weight="normal", dy=0, mono=None, plain=False):
         """Futura PT for words, Berkeley Mono for values. mono=True sets the whole string in mono;
         otherwise value runs (dimensions, angles, sizes, threads, counts) are found and set in mono."""
         tr = f' transform="rotate({rot:.2f} {p[0]:.2f} {p[1]:.2f})"' if rot else ""
@@ -88,15 +125,15 @@ class Sheet:
                 # cairosvg places tspans badly under text-anchor; lay the runs out ourselves
                 w = [_width(r, ms if mo else size, mo, weight) for r, mo in runs]
                 x = p[0] - {"start": 0, "middle": sum(w)/2, "end": sum(w)}[anchor]
-                pad = [0.0] * len(runs)
-                x -= sum(pad) * {"start": 0, "middle": 0.5, "end": 1}[anchor]
-                for (r, mo), wi, pd in zip(runs, w, pad):
-                    x += pd
+                self._text_box(p, sum(w), size, anchor, rot, dy)
+                for (r, mo), wi in zip(runs, w):
                     fam, fs = (MONO, ms) if mo else (SANS, size)
                     self.add(f'<text xml:space="preserve" x="{x:.2f}" y="{p[1]+dy:.2f}" font-family="{fam}" font-size="{fs:.1f}" font-weight="{weight}" fill="{color}" text-anchor="start"{tr}>{esc(r)}</text>')
                     x += wi
                 return
-            body = (f'<tspan font-family="{MONO}" font-size="{ms:.1f}">{esc(t)}</tspan>' if runs and runs[0][1] else esc(t))
+            if runs and runs[0][1]: mono = True
+            body = (f'<tspan font-family="{MONO}" font-size="{ms:.1f}">{esc(t)}</tspan>' if mono else esc(t))
+        self._text_box(p, _width(t, ms if mono else size, bool(mono), weight), size, anchor, rot, dy)
         self.add(f'<text xml:space="preserve" x="{p[0]:.2f}" y="{p[1]+dy:.2f}" font-family="{SANS}" font-size="{size}" font-weight="{weight}" fill="{color}" text-anchor="{anchor}"{tr}>{body}</text>')
     def arrow(self, tip, d):
         # d: unit vector pointing from tail to tip (px)
@@ -106,24 +143,27 @@ class Sheet:
         self.poly([tip, (bx+nx*W, by+ny*W), (bx-nx*W, by-ny*W)], cls="arr")
     def title(self, p, num, name, sub=None, width=300):
         x, y = p
+        self.title_groups.append([]); self._in_title = True
         self.circle((x+22, y), 20, cls="tag")
         self.text((x+22, y+8), str(num), size=22, color=INK, plain=True)
         self.text((x+52, y-6), name, size=22, anchor="start", color=INK, weight="500")
         self.line((x+48, y+2), (x+48+width, y+2), cls="thin")
         if sub:
             self.text((x+52, y+22), sub, size=15, anchor="start", color=INK)
+        self._in_title = False
     def note(self, p, t, size=14, anchor="start"):
         self.text(p, t, size=size, anchor=anchor, color=INK)
-    def svg(self):
+    def svg(self, name=""):
+        self.check(name)
         css = f"""
 .obj{{fill:#fff;stroke:{INK};stroke-width:1.8;stroke-linejoin:round}}
 .objn{{fill:none;stroke:{INK};stroke-width:1.8;stroke-linejoin:round}}
 .thin{{fill:none;stroke:{INK};stroke-width:0.9}}
 .hid{{fill:none;stroke:{INK};stroke-width:1;stroke-dasharray:6 4}}
 .cl{{fill:none;stroke:#555;stroke-width:0.8;stroke-dasharray:18 4 3 4}}
-.dim{{fill:none;stroke:{RED};stroke-width:1}}
-.ext{{fill:none;stroke:{RED};stroke-width:0.8}}
-.arr{{fill:{RED};stroke:none}}
+.dim{{fill:none;stroke:{NAVY};stroke-width:1}}
+.ext{{fill:none;stroke:{NAVY};stroke-width:0.8}}
+.arr{{fill:{NAVY};stroke:none}}
 .tag{{fill:#fff;stroke:{INK};stroke-width:1.2}}
 .hatch{{fill:url(#hatch);stroke:{INK};stroke-width:1.8}}
 .steel{{fill:url(#steel);stroke:{INK};stroke-width:1.8}}
@@ -136,6 +176,11 @@ class Sheet:
         body = "\n".join(self.el)
         return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}">'
                 f'<style>{css}</style>{defs}<rect width="100%" height="100%" fill="#fff"/>{body}</svg>')
+
+def save(sh, out_dir, name):
+    """check the sheet, then rasterize at 2x width to out_dir/name.png"""
+    import cairosvg
+    cairosvg.svg2png(bytestring=sh.svg(name).encode(), write_to=str(out_dir / f"{name}.png"), output_width=sh.w*2)
 
 class View:
     def __init__(self, sheet, ox, oy, s):
@@ -207,7 +252,7 @@ class View:
         am = tang if tang is not None else (a1+a2)/2
         tp = (C[0]+(R+toff)*math.cos(math.radians(am)), C[1]-(R+toff)*math.sin(math.radians(am))+size*0.35)
         self.sh.text(tp, label, size=size)
-    def leader(self, tip, txt, label, anchor="start", size=14, color=RED):
+    def leader(self, tip, txt, label, anchor="start", size=14, color=NAVY):
         T = self.P(tip); X = self.P(txt)
         self.sh.line(X, T, "dim")
         dx, dy = T[0]-X[0], T[1]-X[1]; L = math.hypot(dx, dy)

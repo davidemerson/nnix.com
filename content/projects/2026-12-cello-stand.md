@@ -10,7 +10,7 @@ description = "a music stand for playing seated."
 # overview
 A music stand for playing cello seated. One bent column of 1" square steel tube on three legs, with a walnut desk.
 
-Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
+Metric in mm, to the nearest 0.5 mm. Stock sizes in inches ("), as sold.
 
 <table><thead>
   <tr>
@@ -20,11 +20,11 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
 <tbody>
   <tr>
     <td>floor to top of lip</td>
-    <td>914.5</td>
+    <td>914.5 mm</td>
   </tr>
   <tr>
     <td>floor to top of desk</td>
-    <td>1222</td>
+    <td>1222 mm</td>
   </tr>
   <tr>
     <td>desk tilt</td>
@@ -32,15 +32,15 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
   </tr>
   <tr>
     <td>desk</td>
-    <td>533.5 x 355.5 x 19 walnut</td>
+    <td>533.5 x 355.5 x 19 mm walnut</td>
   </tr>
   <tr>
     <td>base</td>
-    <td>540.5 ⥊ 468 ⥌</td>
+    <td>540.5 mm ⥊ 468 mm ⥌</td>
   </tr>
   <tr>
     <td>tube</td>
-    <td>2031.5 of 1" square, one 8' stick</td>
+    <td>2031.5 mm of 1" square, one 8' stick</td>
   </tr>
   <tr>
     <td>weight</td>
@@ -79,22 +79,22 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
   </tr></thead>
 <tbody>
   <tr>
-    <td>873.5 ⥌ front face, 869 rear</td>
+    <td>873.5 mm ⥌ front face, 869 mm rear</td>
     <td>1" x 1" x 0.125" square tube, lower column</td>
     <td>1</td>
   </tr>
   <tr>
-    <td>253 ⥌ front face, 248.5 rear</td>
+    <td>253 mm ⥌ front face, 248.5 mm rear</td>
     <td>1" x 1" x 0.125" square tube, upper column</td>
     <td>1</td>
   </tr>
   <tr>
-    <td>301.5 ⥌ point to end</td>
+    <td>301.5 mm ⥌ point to end</td>
     <td>1" x 1" x 0.125" square tube, leg</td>
     <td>3</td>
   </tr>
   <tr>
-    <td>254 ⥌</td>
+    <td>254 mm ⥌</td>
     <td>1" x 0.125" flat bar, strip</td>
     <td>2</td>
   </tr>
@@ -104,13 +104,13 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
     <td>4</td>
   </tr>
   <tr>
-    <td>533.5 ⥊ 355.5 ⥌</td>
-    <td>19 walnut, desk</td>
+    <td>533.5 mm ⥊ 355.5 mm ⥌</td>
+    <td>19 mm walnut, desk</td>
     <td>1</td>
   </tr>
   <tr>
-    <td>533.5 ⥊ 25.5 ⥌</td>
-    <td>19 walnut, lip</td>
+    <td>533.5 mm ⥊ 25.5 mm ⥌</td>
+    <td>19 mm walnut, lip</td>
     <td>1</td>
   </tr>
 </tbody></table>
@@ -135,7 +135,7 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
   </tr>
   <tr>
     <td>pad</td>
-    <td>felt or rubber, about 25 square, 3 thick</td>
+    <td>felt or rubber, about 25 mm square, 3 mm thick</td>
     <td>3</td>
   </tr>
 </tbody></table>
@@ -143,7 +143,7 @@ Millimeters, to the nearest 0.5. Stock sizes in inches ("), as sold.
 # build
 1. Legs: set three at 120° on a flat surface. Tack, then weld top and bottom.
 2. Column: weld lower to upper at the 10° miters. Check 20° with a protractor.
-3. Strips: drill. Weld across the upper column's front face, 51 and 254 above the desk bottom, on center. Short alternating welds. Check flat.
+3. Strips: drill. Weld across the upper column's front face, 51 mm and 254 mm above the desk bottom, on center. Short alternating welds. Check flat.
 4. Stand the column on the hub center, bend leaning away from the player, rear leg under the lean. Plumb both ways. Weld.
 5. Cap the legs and the column top. Grind flush. Finish.
 6. Glue the lip to the desk face along the bottom edge. Clamp the frame to the desk back, mark the inserts, drill, set the inserts. Bolt up.

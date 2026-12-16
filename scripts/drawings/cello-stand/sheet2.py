@@ -7,13 +7,13 @@ OUT.mkdir(parents=True, exist_ok=True)
 from cad import *
 from cad import mm
 from geom import *
-import cairosvg
+import cad
 def save(sh, name):
-    cairosvg.svg2png(bytestring=sh.svg().encode(), write_to=str(OUT / f"{name}.png"), output_width=sh.w*2)
+    cad.save(sh, OUT, name)
 
 # ---- view 3: normal to slab back, true size ----
 S = 29
-sh = Sheet(820, 700)
+sh = Sheet(820, 725)
 v = sh.view(410, 520, S)
 T = lambda s: s - S_SLAB0          # height above slab bottom
 v.rect(-10.5, 0, 10.5, 14)
@@ -36,7 +36,7 @@ v.dimH((-10.5, 14), (10.5, 14), 15.3, mm(21), side=1)
 v.dimV((10.5, 0), (10.5, 14), 12.0, mm(14), side=1)
 v.dimH((-5, T(9)), (5, T(9)), 12.4, mm(10) + ' strip', side=1)
 v.dimH((-4, 2), (4, 2), -1.0, mm(8) + ' c-c', side=-1, tx=-2.0)
-v.dimV((4, 2), (4, 10), 7.2, mm(8), side=1)
+v.dimV((4, 2), (4, 10), 9.0, mm(8), side=1)
 v.dimV((-10.5, 0), (-4, 2), -8.4, mm(2), side=-1)
 v.dimV((-10.5, 0), (-4, 10), -9.6, mm(10), side=-1)
 v.dimH((-10.5, 6), (-4, 6), 6, mm(6.5), side=1)
@@ -44,7 +44,7 @@ v.dimH((4, 4), (10.5, 4), 4, mm(6.5), side=1)
 v.dimV((0.5, 0), (0.5, 11), 2.0, mm(11) + ' to column top', side=1)
 v.leader((4.15, 1.85), (6.6, -1.1), "M6 bolt + insert ×4", size=14)
 v.leader((0.5, -1.5), (2.0, -2.2), "column bends 20° toward you here", size=14)
-sh.title((40, 645), 3, "Back of desk, true size", "looking straight at the back of the desk; mm", width=420)
+sh.title((40, 672), 3, "Back of desk, true size", "looking straight at the back of the desk", width=420)
 save(sh, "03-back")
 
 # ---- view 4: base plan ----
@@ -65,7 +65,7 @@ for d in dirs.values():
     v.line((-0.8*d[0], -0.8*d[1]), (13*d[0], 13*d[1]), "cl")
 v.rect(-0.5, -0.5, 0.5, 0.5)
 v.line((-0.5, -0.5), (0.5, 0.5), "thin"); v.line((-0.5, 0.5), (0.5, -0.5), "thin")
-v.dim((0, 0), (0, 12), -150, '305 hub to tip, typ.', tpos=0.62)
+v.dim((0, 0), (0, 12), -150, mm(12) + ' hub to tip, typ.', tpos=0.62)
 v.angle((0, 0), 4.0, 90, 210, "120°", toff=18)
 v.angle((0, 0), 4.0, 210, 330, "120°", toff=18)
 v.angle((0, 0), 4.0, -30, 90, "120°", toff=18)

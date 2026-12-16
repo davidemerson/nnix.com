@@ -41,7 +41,7 @@ def side_view(sh, ox, oy, S):
     v.leader(Q(O_LIP1, -0.6), (10.6, 32.5), "walnut lip", size=14)
     v.leader((-0.5, 20), (-4.5, 22), '1" sq. tube', size=14, anchor="end")
     v.leader((-6, LEG_TOP), (-8.0, 4.5), "leg ×3", size=14, anchor="end")
-    v.leader((-11.5, PAD*0.5), (-10.2, -1.7), "felt pad ~3 thick ×3", size=13)
+    v.leader((-11.5, PAD*0.5), (-10.2, -1.7), "felt ~3 mm ×3", size=13)
     sh.note(v.P((7.8, -3.9)), "player →", size=15)
     return v
 
@@ -68,13 +68,13 @@ def front_view(sh, ox, oy, S):
     v.leader((-5, (LIP_TOP_H + lipb)/2), (-8.5, 30.5), "lip", size=14, anchor="end")
     return v
 
-import cairosvg
+import cad
 def save(sh, name):
-    cairosvg.svg2png(bytestring=sh.svg().encode(), write_to=str(OUT / f"{name}.png"), output_width=sh.w*2)
+    cad.save(sh, OUT, name)
 S = 12.5
 sh = Sheet(640, 830)
 side_view(sh, 330, 660, S)
-sh.title((40, 785), 1, "Side elevation", "mm, nearest 0.5; stock sizes in inches (\"); desk 20° back", width=330)
+sh.title((40, 785), 1, "Side elevation", "metric to the nearest 0.5 mm; stock sizes in inches (\")", width=330)
 save(sh, "01-side")
 sh = Sheet(520, 830)
 front_view(sh, 260, 660, S)
