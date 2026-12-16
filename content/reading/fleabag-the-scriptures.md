@@ -1,6 +1,5 @@
 +++
 title = "Fleabag: The Scriptures"
-description = "Fleabag: The Scriptures by Phoebe Waller-Bridge (2019). On my reading list."
 date = 2026-04-13
 [taxonomies]
   readstate = ["queue"]

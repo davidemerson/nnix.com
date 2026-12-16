@@ -1,6 +1,5 @@
 +++
 title = "Revolutionary Letters"
-description = "Revolutionary Letters by Diane di Prima, Francesca Wade and Sophie Lewis (1968). On my reading list."
 date = 2025-01-09
 [taxonomies]
   readstate = ["queue"]

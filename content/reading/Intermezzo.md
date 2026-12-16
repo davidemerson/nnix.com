@@ -1,6 +1,5 @@
 +++
 title = "Intermezzo"
-description = "Intermezzo by Sally Rooney (2024). On my reading list."
 date = 2025-01-09
 [taxonomies]
   readstate = ["queue"]

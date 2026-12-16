@@ -1,6 +1,5 @@
 +++
 title = "Manifesto"
-description = "Manifesto by McSweeney's Quarterly Concern (2024). On my reading list."
 date = 2025-01-09
 [taxonomies]
   readstate = ["queue"]
