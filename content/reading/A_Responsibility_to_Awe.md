@@ -1,8 +1,8 @@
 +++
 title = "A Responsibility to Awe"
-date = 2026-12-16
+date = 2026-12-18
 [taxonomies]
-  readstate = ["queue"]
+  readstate = ["reading"]
   authorname = ["Elson, Rebecca"]
   pubyear = ["2001"]
   recommender = ["Julian P."]
