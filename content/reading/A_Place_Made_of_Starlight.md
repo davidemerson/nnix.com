@@ -1,6 +1,6 @@
 +++
 title = "A Place Made of Starlight"
-date = 2025-04-25
+date = 2026-12-18
 [taxonomies]
   readstate = ["reading"]
   authorname = ["Cooley, Peter"]
