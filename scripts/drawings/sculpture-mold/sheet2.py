@@ -1,0 +1,17 @@
+from geom import *
+from cad import Sheet, save
+sh = Sheet(727, 610)
+v = sh.view(110, 420, 3.1)
+v.rect(-T, 0, 0, BOX_H); v.rect(BOX_L, 0, BOX_L+T, BOX_H)
+v.rect(-T-6, -T, BOX_L+T+6, 0)
+v.rect(0, 0, BOX_L, LEVEL, "hatch")
+v.poly([(a+WALL, b) for a, b in SIDE])
+v.dimV((BOX_L+T, 0), (BOX_L+T, BOX_H), BOX_L+T+30, f"{BOX_H} mm", side=1)
+v.dimV((BOX_L, 0), (BOX_L, LEVEL), BOX_L+T+12, f"{LEVEL} mm", side=1)
+pk = max(SIDE, key=lambda p: p[1])
+v.dimV((pk[0]+WALL, 0), (pk[0]+WALL, H), 58, f"{H} mm", side=-1)
+v.dimV((pk[0]+WALL, H), (pk[0]+WALL, LEVEL), 98, f"{LEVEL-H} mm", side=1, arrows_out=True)
+v.leader((min(x for x, z in SIDE if z < .01)+WALL, 0.5), (6, -T-14), "sulfur-free clay under the edge", size=14)
+v.leader((BOX_L-7, 0), (100, -T-14), "board", size=14)
+sh.title((30, 565), 2, "Pour", "section, base down on the board; one pour, from one low corner", width=520)
+save(sh, OUT, "02-pour")
