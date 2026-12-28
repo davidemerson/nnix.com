@@ -15,5 +15,5 @@ v.dimH((back[0]+WALL, -back[1]), (inn, -back[1]), 12, f"{WAX} mm", side=1, arrow
 v.leader((52, -2), (60, 14), "open base", size=14)
 v.leader((max(p[0] for p in f(SIDE))-4, -3), (BOX_L+T+5, -30), "toe solid", size=14)
 v.leader((BOX_L-6, -70), (BOX_L+T+5, -78), "silicone", size=14)
-sh.title((30, 546), 3, "Wax", "section, mold inverted in its box; core shape is approximate", width=520)
+sh.title((30, 546), 3, "Wax", "section, mold inverted in its box; cavity shape is approximate", width=520)
 save(sh, OUT, "03-wax")
