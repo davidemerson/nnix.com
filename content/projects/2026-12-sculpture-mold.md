@@ -1,8 +1,8 @@
 +++
-title = "ball figure"
-slug = "ball-figure"
+title = "untitled"
+slug = "untitled-mold"
 date = 2026-12-26
-description = "silicone mold, then wax"
+description = "a silicone mold."
 [extra]
   toc = true
 +++
@@ -53,15 +53,26 @@ A silicone mold of a clay figure by [Julian Prairie](https://julianprairie.com),
 
 {{ <img id="/images/sculpture-mold/03-wax.png" alt="section of the wax: mold inverted in its box, 5 mm wax wall, open base, solid toe" /> }}
 
+# notes on materials
+- Do not use latex gloves. Vinyl, as latex inhibits curing of silicone. Nitrile is iffy. Just use vinyl.
+- Do not use wood for building the box, some species and treatments inhibit cure. If you must, cover it with packing tape. Acrylic or melamine is safer, since it will not inhibit the cure.
+- Krylon Crystal Clear acrylic spray as a coat on the model before doing the mold, this is important because of the interactions with the silicone curing. Amines are the issue, if you need to make do with another brand. Check for triethylamine and the like, it'll stop silicone from curing.
+- You need a thermometer (like a Thermapen, high speed accurate one) or a wax melting pot as you might use for candle making.
+- Clay for sealing the enclosure you make needs to be sulfur free plasteline.
+
+
 # build
+## prep the original
+1. Brush off loose crumbs. Blast with compressed air.
+2. Spray with an amine-free acrylic spray (Krylon Crystal Clear). Allow this to dry entirely.
+
 ## the mold
-1. Brush off loose crumbs.
-2. Bed the base on the board. Fill under the edge with sulfur-free clay.
-5. Build the box and seal its corners. Mark the seam line on the outside.
-6. Mix 1:1. Degas the bucket for 2 to 3 minutes at 29 inHg.
-7. Pour slowly into one low corner, with the vibrator on low. Stop at 95 mm.
-8. Cure 4 hours, at 18 °C or warmer.
-9. Cut in a zigzag from the base, up the back and over the head. Don't cut more than you need to, you just want to pull the piece from the mold, not totally disconnect the mold halves (you'll have a registration issue if you do).
+1. Bed the base on the board. Fill under the edge with sulfur-free clay. Some bits aren't entirely square, so those need to be made square by filling with clay.
+2. Build the box and seal its corners. Mark the seam line on the outside.
+3. Mix 1:1. Degas the bucket for 2 to 3 minutes at 29 inHg.
+4. Pour slowly into one low corner, with the vibrator on low. Stop at 95 mm.
+5. Cure 4 hours, at 18 °C or warmer.
+6. Cut in a zigzag from the base, up the back and over the head. Don't cut more than you need to, you just want to pull the piece from the mold, not totally disconnect the mold halves (you'll have a registration issue if you do).
 
 ## the wax
 Put the mold back in its box, base up. The box keeps the cut shut.
@@ -75,15 +86,15 @@ The [Metal Museum](https://metalmuseum.org/_files/ugd/2193dd_8054b9fe7c0f424ebb9
   </tr></thead>
 <tbody>
   <tr>
-    <td>1</td>
+    <td>1 (slush)</td>
     <td>110 °C (230 °F)</td>
   </tr>
   <tr>
-    <td>2</td>
+    <td>2 (slush)</td>
     <td>99 °C (210 °F)</td>
   </tr>
   <tr>
-    <td>3</td>
+    <td>3 (slush)</td>
     <td>82 °C (180 °F)</td>
   </tr>
   <tr>
