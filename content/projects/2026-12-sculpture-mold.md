@@ -27,7 +27,7 @@ A silicone mold of a clay figure by [Julian Prairie](https://julianprairie.com),
   </tr>
   <tr>
     <td>box, inside</td>
-    <td>140 mm x 120 mm x 120 mm high</td>
+    <td>130 mm x 130 mm x 130 mm high</td>
   </tr>
   <tr>
     <td>rubber</td>
@@ -55,7 +55,7 @@ A silicone mold of a clay figure by [Julian Prairie](https://julianprairie.com),
 {{ <img id="/images/sculpture-mold/03-wax.png" alt="section of the wax: mold inverted in its box, 5 mm wax wall, open base, solid toe" /> }}
 
 # notes on materials
-- Wear vinyl gloves. Latex stops platinum silicone curing, and some nitrile does too.
+- Wear vinyl gloves. Latex stops silicone curing, and some nitrile does too.
 - Do not use wood for building the box, some species and treatments inhibit cure. If you must, cover it with packing tape. Acrylic or melamine is safer, since it will not inhibit the cure.
 - Krylon Crystal Clear acrylic spray as a coat on the model before doing the mold, this is important because of the interactions with the silicone curing. Amines are the issue, if you need to make do with another brand. Check for triethylamine and the like, it'll stop silicone from curing.
 - You need a thermometer (like a Thermapen, high speed accurate one) or a wax melting pot as you might use for candle making.
@@ -70,7 +70,7 @@ A silicone mold of a clay figure by [Julian Prairie](https://julianprairie.com),
 ## the mold
 1. Bed the base on the board. Fill under the edge with sulfur-free clay. Some bits aren't entirely square, so those need to be made square by filling with clay.
 2. Build the box and seal its corners. Mark the seam line on the outside.
-3. Mix 1:1. Pot life is 50 minutes. Degas the bucket for 2 to 3 minutes at 29 inHg. Only the bucket: don't pull vacuum on the filled box, or air in the clay will bubble into the rubber.
+3. Mix 1:1. Pot life is 50 minutes. Degas the bucket for 2 to 3 minutes at 29 inHg. For the mold, we pull a vacuum on the bucket because the terra cotta is porous and traps air that will leak into the rubber under vacuum. If you have a nonporous original, it is ok to pull a second vacuum after you pour the rubber.
 4. Pour slowly into one low corner, with the vibrator on low. Stop at 95 mm.
 5. Cure 4 hours, at 18 °C or warmer.
 6. Cut in a zigzag from the base, up the back and over the head. Don't cut more than you need to, you just want to pull the piece from the mold, not totally disconnect the mold halves (you'll have a registration issue if you do).
